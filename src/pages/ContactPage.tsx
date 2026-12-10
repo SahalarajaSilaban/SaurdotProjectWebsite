@@ -47,21 +47,42 @@ export const ContactPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#f6efe4] pt-24 text-[#1b1314]">
-      {/* Top Section: Bright Parchment Direct Message Form */}
-      <section className="relative overflow-hidden bg-[#f6efe4] pb-16 pt-8">
-        <img
-          src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
-          alt=""
+    <div className="min-h-screen bg-[#f6efe4] pt-16 text-[#1b1314]">
+      {/* Top Section: Bright Parchment Direct Message Form Framed by Dual Stacked Gorga Columns */}
+      <section className="relative overflow-hidden bg-[#f6efe4] pb-16 pt-14">
+        {/* Left Gorga Column (2 stacked vertically with ~1cm / 38px gap, shifted ~2cm outward) */}
+        <div
           aria-hidden="true"
-          className="pointer-events-none absolute -left-24 top-12 hidden h-[480px] w-auto opacity-[0.07] md:block"
-        />
-        <img
-          src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
-          alt=""
+          className="pointer-events-none absolute inset-y-0 -left-[68px] hidden flex-col items-center justify-center gap-[38px] md:flex lg:-left-[52px] xl:-left-[36px]"
+        >
+          <img
+            src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
+            alt=""
+            className="h-[360px] w-auto select-none object-contain opacity-[0.26]"
+          />
+          <img
+            src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
+            alt=""
+            className="h-[360px] w-auto select-none object-contain opacity-[0.26]"
+          />
+        </div>
+
+        {/* Right Gorga Column (2 mirrored & stacked vertically with ~1cm / 38px gap, shifted ~2cm outward) */}
+        <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-24 top-12 hidden h-[480px] w-auto -scale-x-100 opacity-[0.07] md:block"
-        />
+          className="pointer-events-none absolute inset-y-0 -right-[68px] hidden flex-col items-center justify-center gap-[38px] md:flex lg:-right-[52px] xl:-right-[36px]"
+        >
+          <img
+            src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
+            alt=""
+            className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.26]"
+          />
+          <img
+            src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
+            alt=""
+            className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.26]"
+          />
+        </div>
 
         <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
           <div className="text-center">

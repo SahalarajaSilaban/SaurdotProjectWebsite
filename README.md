@@ -86,5 +86,4 @@ npm run lint       # ESLint
 
 ## Notes
 
-- The folder `Saurdot 2.0/Raphael` is shown on the site as **Rafael** (Chairman).
 - The 3D logo uses `public/media/logo/LogoFor3D-vector.svg`, a two-layer trace of `LogoFor3D.png`. If the logo changes, the trace has to be regenerated.

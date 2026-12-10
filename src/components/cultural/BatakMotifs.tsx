@@ -17,11 +17,11 @@ export const UlosDivider: React.FC<{
   if (variant === 'gorga') {
     return (
       <div
-        className={`relative w-full overflow-hidden border-y border-[#1b1314]/20 bg-[#140a0c] ${className}`}
+        className={`relative w-full overflow-hidden border-y border-[#1b1314]/20 bg-black ${className}`}
         aria-hidden="true"
       >
         <div
-          className="h-9 w-full bg-repeat-x bg-[length:auto_100%] opacity-95 sm:h-11"
+          className="h-9 w-full bg-repeat-x bg-[length:auto_100%] sm:h-11"
           style={{
             backgroundImage: "url('/media/Gorga/processed/divider-gorga-horizontal.svg')",
           }}

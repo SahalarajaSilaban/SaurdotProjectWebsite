@@ -103,8 +103,8 @@ export const ACTIVITIES_DATA: ActivityItem[] = [
       en: 'Sunday School Visit — HKBP Sirisirisi',
     },
     date: {
-      id: '2025',
-      en: '2025',
+      id: '16 November 2025',
+      en: 'November 16, 2025',
     },
     location: 'HKBP Sirisirisi, Doloksanggul',
     category: 'social',
@@ -117,8 +117,8 @@ export const ACTIVITIES_DATA: ActivityItem[] = [
       en: 'A heartwarming fellowship with HKBP Sirisirisi Sunday School children featuring singing, storytelling, and engaging educational games.',
     },
     story: {
-      id: 'Saurdot menyapa adik-adik Sekolah Minggu di HKBP Sirisirisi dalam suasana penuh sukacita dan kekeluargaan. Bersama para pengajar dan jemaat, anggota Saurdot membawakan sesi interaktif, pujian bersama, serta aktivitas kreatif yang menumbuhkan karakter, iman, dan semangat saling mengasihi sejak dini.',
-      en: 'Saurdot spent a joyful day with the Sunday School children at HKBP Sirisirisi. Alongside teachers and congregation members, the team led interactive sessions, songs, and creative group activities aimed at nurturing faith, character, and kindness from a young age.',
+      id: 'Pada Minggu, 16 November 2025, Saurdot menyapa adik-adik Sekolah Minggu di HKBP Sirisirisi dalam suasana penuh sukacita dan kekeluargaan. Bersama para pengajar dan jemaat, anggota Saurdot membawakan sesi interaktif, pujian bersama, serta aktivitas kreatif yang menumbuhkan karakter, iman, dan semangat saling mengasihi sejak dini.',
+      en: 'On Sunday, November 16, 2025, Saurdot spent a joyful day with the Sunday School children at HKBP Sirisirisi. Alongside teachers and congregation members, the team led interactive sessions, songs, and creative group activities aimed at nurturing faith, character, and kindness from a young age.',
     },
     quote: {
       id: '“Menumbuhkan kepedulian, iman, dan sukacita dalam kebersamaan.”',

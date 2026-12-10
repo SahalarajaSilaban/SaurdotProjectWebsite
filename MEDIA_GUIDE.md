@@ -28,7 +28,7 @@ public/
 ## Menambahkan Foto Anggota Saurdot 2.0 (Otomatis Terdeteksi!)
 
 Anda **tidak perlu mengubah kode** saat foto anggota **Saurdot 2.0** sudah siap:
-1. Masukkan file foto (`.jpg`, `.jpeg`, `.png`, atau `.webp`) langsung ke folder masing-masing anggota di `public/media/members/Saurdot 2.0/<Nama>/` (misal `Raphael/`, `Alvaro/`, `Aurel/`, `Bram/`, `Johan/`, `Krisjohn/`, `Meta/`, `Naomi/`, `Tabitha/`).
+1. Masukkan file foto (`.jpg`, `.jpeg`, `.png`, atau `.webp`) langsung ke folder masing-masing anggota di `public/media/members/Saurdot 2.0/<Nama Lengkap>/` (misal `Rafael Y. Panjaitan/`, `Alvaro B. C. Munthe/`, `Aurel I. Manik/`, `Bram A. Nababan/`, `Johan R. Silalahi/`, `Krisjhon M. Purba/`, `Meta S. Sinaga/`, `Naomi A. Sihombing/`, `Tabitha K. F. Simangunsong/`).
 2. Jika satu folder berisi lebih dari 1 foto, kartu anggota otomatis menampilkan tombol titik penggeser foto (photo switcher).
 3. Jalankan ulang `npm run build` (atau push ke Git/Netlify) dan foto akan langsung tampil menggantikan placeholder.
 

@@ -28,23 +28,17 @@ export const ActivitiesPage: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-[#f6efe4] pt-16 text-[#1b1314]">
-      {/* Warm Cultural Header with Bold Red & Black Gorga Backdrop */}
+      {/* Warm Cultural Header with Custom bgKegiatan Gorga Backdrop */}
       <section className="relative overflow-hidden bg-[#f6efe4] pb-12 pt-16">
         <img
-          src="/media/Gorga/processed/gorga-01-red-black-bold.svg"
+          src="/media/Gorga/Ornamen Tambahan & Desain/bgKegiatan.png"
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute -left-24 top-1/2 hidden h-[520px] w-auto -translate-y-1/2 -scale-x-100 object-contain opacity-[0.16] md:block"
-        />
-        <img
-          src="/media/Gorga/processed/gorga-01-red-black-bold.svg"
-          alt=""
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-4 top-1/2 h-[540px] w-auto -translate-y-1/2 object-contain opacity-[0.46] sm:right-4"
+          className="pointer-events-none absolute inset-0 h-full w-full select-none object-cover object-right opacity-95"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#f6efe4]/90 via-[#f6efe4]/70 to-transparent"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#f6efe4]/55 via-[#f6efe4]/20 to-transparent"
         />
 
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6">

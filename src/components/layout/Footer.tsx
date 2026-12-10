@@ -13,13 +13,13 @@ export const Footer: React.FC = () => {
       <UlosDivider variant="gorga" />
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
-        <div className="space-y-3">
+        <div className="flex flex-col items-start">
           <img
             src={HERO_LOGO_CONFIG.navbarLogoSrc}
             alt="SAURDOT Satahi Saoloan"
-            className="h-11 w-auto object-contain"
+            className="h-auto w-60 object-contain sm:w-72 md:w-[290px]"
           />
-          <p className="font-mono-editorial text-xs text-[#d4a359]">
+          <p className="font-mono-editorial mt-5 pl-1 text-xs tracking-wider text-[#d4a359]">
             SMAN 2 LINTONGNIHUTA • EST. 2025
           </p>
         </div>

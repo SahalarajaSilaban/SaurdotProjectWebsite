@@ -80,14 +80,18 @@ export const MembersPage: React.FC = () => {
   const gen2Members = MEMBERS_DATA.filter((m) => m.generation === '2.0');
 
   return (
-    <div className="min-h-screen bg-[#f6efe4] pt-24 text-[#1b1314]">
-      {/* Warm Cultural Header */}
-      <section className="relative overflow-hidden bg-[#f6efe4] pb-12 pt-8">
+    <div className="min-h-screen bg-[#f6efe4] pt-16 text-[#1b1314]">
+      {/* Warm Cultural Header with Custom bgAnggota Gorga Pattern */}
+      <section className="relative overflow-hidden bg-[#f6efe4] pb-12 pt-16">
         <img
-          src="/media/Gorga/processed/gorga-04-pola-crimson.svg"
+          src="/media/Gorga/Ornamen Tambahan & Desain/bgAnggota.png"
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute -right-10 bottom-0 hidden h-56 w-auto opacity-[0.12] md:block"
+          className="pointer-events-none absolute inset-0 h-full w-full select-none object-cover object-center opacity-75 mix-blend-multiply contrast-[1.12]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#f6efe4]/68 via-[#f6efe4]/30 to-transparent"
         />
 
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
@@ -105,8 +109,8 @@ export const MembersPage: React.FC = () => {
           <div className="mt-8 flex flex-wrap gap-2.5">
             {[
               { key: 'all' as const, label: t(UI_LABELS.members.genAll) },
-              { key: '1.0' as const, label: 'Saurdot 1.0 (Gen 1)' },
-              { key: '2.0' as const, label: 'Saurdot 2.0 (Gen 2)' },
+              { key: '1.0' as const, label: 'Saurdot 1.0 (XII)' },
+              { key: '2.0' as const, label: 'Saurdot 2.0 (XIII)' },
             ].map((tab) => (
               <button
                 key={tab.key}
@@ -174,7 +178,7 @@ export const MembersPage: React.FC = () => {
                 {t(UI_LABELS.members.gen2Title)}
               </h2>
               <span className="font-mono-editorial text-xs uppercase tracking-[0.2em] text-[#9e2a2b]">
-                {gen2Members.length} Members • Next Chapter
+                {gen2Members.length} Members • Angkatan XIII
               </span>
             </div>
 
