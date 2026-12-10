@@ -1,0 +1,18 @@
+<svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="540" fill="#171012" />
+  <rect x="36" y="36" width="728" height="468" fill="#f5efe6" />
+  <rect x="36" y="36" width="728" height="72" fill="#1b1314" />
+  <text x="400" y="82" text-anchor="middle" fill="#f5efe6" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="4">SAURDOT NEWS</text>
+  <line x1="64" y1="136" x2="736" y2="136" stroke="#b83a3a" stroke-width="3" />
+  <rect x="64" y="160" width="320" height="240" fill="#e5d7c5" stroke="#1b1314" stroke-width="2" />
+  <path d="M120 340 L200 245 L265 305 L315 265 L360 340 Z" fill="#b83a3a" fill-opacity="0.45" />
+  <circle cx="155" cy="215" r="24" fill="#d4a359" fill-opacity="0.7" />
+  <rect x="410" y="166" width="310" height="22" fill="#1b1314" fill-opacity="0.85" />
+  <rect x="410" y="206" width="280" height="12" fill="#1b1314" fill-opacity="0.3" />
+  <rect x="410" y="230" width="300" height="12" fill="#1b1314" fill-opacity="0.3" />
+  <rect x="410" y="254" width="260" height="12" fill="#1b1314" fill-opacity="0.3" />
+  <rect x="410" y="294" width="305" height="12" fill="#b83a3a" fill-opacity="0.35" />
+  <rect x="410" y="318" width="290" height="12" fill="#1b1314" fill-opacity="0.25" />
+  <rect x="410" y="342" width="240" height="12" fill="#1b1314" fill-opacity="0.25" />
+  <text x="400" y="466" text-anchor="middle" fill="#7a1f22" font-family="monospace" font-size="14">INTERACTIVE LEARNING &amp; EDUCATIONAL GAMES • SAITNIHUTA</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="540" fill="#231215" />
+  <g stroke="#d4a359" stroke-opacity="0.3" stroke-width="1.5" fill="none">
+    <circle cx="400" cy="270" r="190" />
+    <circle cx="400" cy="270" r="140" />
+    <circle cx="400" cy="270" r="90" />
+  </g>
+  <rect x="160" y="130" width="480" height="280" rx="12" fill="#120b0d" stroke="#b83a3a" stroke-width="2" />
+  <text x="400" y="248" text-anchor="middle" fill="#f5efe6" font-family="Georgia, serif" font-size="28" font-weight="bold">MAULIATE SAITNIHUTA!</text>
+  <text x="400" y="292" text-anchor="middle" fill="#d4a359" font-family="sans-serif" font-size="18">"Bersama kita kuat, bersama kita tak terkalahkan"</text>
+  <text x="400" y="345" text-anchor="middle" fill="#f5efe6" fill-opacity="0.6" font-family="monospace" font-size="13">POLAROID ARCHIVE • REPLACE WITH REAL PHOTO</text>
+</svg>

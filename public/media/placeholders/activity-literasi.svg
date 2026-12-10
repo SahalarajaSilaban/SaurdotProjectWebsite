@@ -1,0 +1,8 @@
+<svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="540" fill="#160f11" />
+  <path d="M0 440 L100 390 L200 440 L300 390 L400 440 L500 390 L600 440 L700 390 L800 440" fill="none" stroke="#b83a3a" stroke-width="3" />
+  <path d="M0 465 L100 415 L200 465 L300 415 L400 465 L500 415 L600 465 L700 415 L800 465" fill="none" stroke="#d4a359" stroke-width="2" stroke-opacity="0.7" />
+  <text x="400" y="220" text-anchor="middle" fill="#f5efe6" font-family="Georgia, serif" font-size="32" font-weight="bold">RUANG BELAJAR &amp; LITERASI</text>
+  <text x="400" y="268" text-anchor="middle" fill="#d4a359" font-family="sans-serif" font-size="18">Youth Empowerment &amp; Inclusive Curiosity</text>
+  <text x="400" y="318" text-anchor="middle" fill="#f5efe6" fill-opacity="0.55" font-family="monospace" font-size="13">SAMPLE ACTIVITY • ADD YOUR PHOTOS IN public/media/activities/</text>
+</svg>

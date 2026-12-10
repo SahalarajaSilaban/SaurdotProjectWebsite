@@ -1,0 +1,20 @@
+<svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b1214" />
+      <stop offset="100%" stop-color="#0d0809" />
+    </linearGradient>
+    <pattern id="dots1" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.5" fill="#b83a3a" fill-opacity="0.35" />
+    </pattern>
+  </defs>
+  <rect width="800" height="540" fill="url(#g1)" />
+  <rect width="800" height="540" fill="url(#dots1)" />
+  <rect x="28" y="28" width="744" height="484" fill="none" stroke="#d4a359" stroke-opacity="0.45" stroke-width="2" />
+  <path d="M120 350 C250 220 550 220 680 350" fill="none" stroke="#b83a3a" stroke-width="4" stroke-opacity="0.7" />
+  <circle cx="400" cy="215" r="76" fill="#b83a3a" fill-opacity="0.18" stroke="#d4a359" stroke-width="2" />
+  <path d="M352 225 L400 175 L448 225 L434 252 H366 Z" fill="none" stroke="#f5efe6" stroke-width="3" />
+  <text x="400" y="348" text-anchor="middle" fill="#f5efe6" font-family="Georgia, serif" font-size="30" font-weight="bold">SAURDOT GOES TO SCHOOL</text>
+  <text x="400" y="388" text-anchor="middle" fill="#d4a359" font-family="monospace" font-size="16" letter-spacing="3">UPT SD NEGERI 021 SAITNIHUTA • 22 AUG 2025</text>
+  <text x="400" y="450" text-anchor="middle" fill="#f5efe6" fill-opacity="0.55" font-family="sans-serif" font-size="14">Drop your real event photo in public/media/activities/saitnihuta/</text>
+</svg>

@@ -1,0 +1,8 @@
+PAKET VEKTOR GORGA BATAK
+
+Setiap desain memiliki file SVG yang sudah ditelusuri menjadi bentuk vektor.
+Warna dikelompokkan ke dalam <g> terpisah (layer) dan dapat dipilih/diedit di Inkscape, Adobe Illustrator, atau CorelDRAW (buka/impor SVG).
+PNG disertakan sebagai pratinjau resolusi 2x dan mempertahankan latar belakang asli.
+
+Catatan: hasil tracing mengikuti detail/resolusi gambar sumber; beberapa detail sangat kecil dapat disederhanakan.
+Mengubah gambar menjadi SVG tidak otomatis memberikan hak penggunaan komersial. Pastikan Anda memiliki izin/lisensi untuk setiap gambar sumber, terutama gambar yang memuat watermark atau berasal dari stok.
