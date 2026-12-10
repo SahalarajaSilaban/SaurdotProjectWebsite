@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { UI_LABELS } from '../data/siteContent';
-import { GorgaBackdrop, RumahBolonEmblem, UlosDivider } from '../components/cultural/BatakMotifs';
+import { GorgaBackdrop, UlosDivider } from '../components/cultural/BatakMotifs';
 
 export const AboutPage: React.FC = () => {
   const { t } = useLanguage();
@@ -65,16 +65,20 @@ export const AboutPage: React.FC = () => {
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="flex flex-col justify-center rounded-3xl border border-[#d4a359]/40 bg-[#2a0c0e]/90 p-7 shadow-xl md:col-span-5"
+            className="flex h-full flex-col justify-between rounded-3xl border border-[#d4a359]/40 bg-[#2a0c0e]/92 p-8 shadow-xl sm:p-9 md:col-span-5"
           >
-            <RumahBolonEmblem className="mb-4 h-12 w-16 text-[#d4a359]" />
-            <p className="font-display text-2xl font-black italic text-[#f5efe6]">
-              “Saurdot, Satahi, Saoloan”
-            </p>
-            <p className="font-mono-editorial mt-2 text-xs uppercase tracking-[0.2em] text-[#d4a359]">
-              SMAN 2 LINTONGNIHUTA • EST. 2025
-            </p>
-            <p className="mt-4 text-sm leading-relaxed text-[#f5efe6]/85">
+            <div>
+              <p className="font-display text-2xl font-black italic leading-snug text-[#f5efe6] sm:text-3xl">
+                “Saurdot, Satahi, Saoloan”
+              </p>
+              <p className="font-mono-editorial mt-2.5 text-xs font-bold uppercase tracking-[0.22em] text-[#d4a359]">
+                SMAN 2 LINTONGNIHUTA • EST. 2025
+              </p>
+            </div>
+
+            <div className="my-5 h-px w-full bg-gradient-to-r from-[#d4a359]/55 via-[#d4a359]/20 to-transparent" />
+
+            <p className="text-base leading-relaxed text-[#f5efe6]/90">
               {t(UI_LABELS.home.visionText)}
             </p>
           </motion.div>

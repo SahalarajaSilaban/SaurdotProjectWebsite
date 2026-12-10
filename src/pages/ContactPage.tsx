@@ -238,7 +238,10 @@ export const ContactPage: React.FC = () => {
           </h2>
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="rounded-2xl border border-[#d4a359]/25 bg-[#2a1519] p-5">
+            <a
+              href={`tel:${CONTACT_INFO.contactPerson}`}
+              className="rounded-2xl border border-[#d4a359]/25 bg-[#2a1519] p-5 transition hover:border-[#d4a359]"
+            >
               <Phone className="h-5 w-5 text-[#d4a359]" />
               <p className="font-mono-editorial mt-3 text-xs uppercase tracking-wider text-[#f5efe6]/60">
                 {t(UI_LABELS.contact.cpLabel)}
@@ -246,7 +249,7 @@ export const ContactPage: React.FC = () => {
               <p className="mt-1 text-base font-bold text-[#f5efe6]">
                 {CONTACT_INFO.contactPerson}
               </p>
-            </div>
+            </a>
 
             <a
               href={`mailto:${CONTACT_INFO.email}`}

@@ -25,9 +25,9 @@ export const Navbar: React.FC = () => {
 
   const navItems = [
     { to: '/', label: t(UI_LABELS.nav.home) },
+    { to: '/about', label: t(UI_LABELS.nav.about) },
     { to: '/activities', label: t(UI_LABELS.nav.activities) },
     { to: '/members', label: t(UI_LABELS.nav.members) },
-    { to: '/about', label: t(UI_LABELS.nav.about) },
     { to: '/contact', label: t(UI_LABELS.nav.contact) },
   ];
 

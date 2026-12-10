@@ -82,7 +82,7 @@ npm run lint       # ESLint
 
 - **Activities:** add photos to `public/media/activities/<folder>/`, then add an entry in `src/data/activities.ts`.
 - **Saurdot 2.0 photos:** drop images into `public/media/members/Saurdot 2.0/<Name>/`. They are detected at build/dev time (`vite.config.ts`). Multiple photos show a photo switcher on the card.
-- **Contact person number:** currently `-`; edit it in `src/data/siteContent.ts`.
+- **Contact details:** phone number (`081805500113`), email, Instagram, and address are configured in `src/data/siteContent.ts`.
 
 ## Notes
 

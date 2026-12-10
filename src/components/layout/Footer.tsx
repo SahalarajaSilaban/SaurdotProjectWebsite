@@ -13,15 +13,12 @@ export const Footer: React.FC = () => {
       <UlosDivider variant="gorga" />
 
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
-        <div className="space-y-4">
+        <div className="space-y-3">
           <img
             src={HERO_LOGO_CONFIG.navbarLogoSrc}
             alt="SAURDOT Satahi Saoloan"
             className="h-11 w-auto object-contain"
           />
-          <p className="max-w-sm text-sm leading-relaxed text-[#f5efe6]/75">
-            {t(UI_LABELS.home.mottoSubtitle)}
-          </p>
           <p className="font-mono-editorial text-xs text-[#d4a359]">
             SMAN 2 LINTONGNIHUTA • EST. 2025
           </p>
@@ -38,6 +35,11 @@ export const Footer: React.FC = () => {
               </Link>
             </li>
             <li>
+              <Link to="/about" className="transition hover:text-[#f5efe6]">
+                {t(UI_LABELS.nav.about)}
+              </Link>
+            </li>
+            <li>
               <Link to="/activities" className="transition hover:text-[#f5efe6]">
                 {t(UI_LABELS.nav.activities)}
               </Link>
@@ -45,11 +47,6 @@ export const Footer: React.FC = () => {
             <li>
               <Link to="/members" className="transition hover:text-[#f5efe6]">
                 {t(UI_LABELS.nav.members)}
-              </Link>
-            </li>
-            <li>
-              <Link to="/about" className="transition hover:text-[#f5efe6]">
-                {t(UI_LABELS.nav.about)}
               </Link>
             </li>
             <li>
@@ -89,9 +86,10 @@ export const Footer: React.FC = () => {
         </div>
       </div>
 
-      <div className="border-t border-[#f5efe6]/10 px-4 py-5 text-center text-xs text-[#f5efe6]/55">
-        © {new Date().getFullYear()} Saurdot Social Project — Satahi Saoloan. Built for{' '}
-        <span className="text-[#d4a359]">saurdot.site</span>.
+      <div className="border-t border-[#f5efe6]/10 px-4 py-5">
+        <p className="mx-auto flex max-w-6xl items-center justify-center text-center text-xs text-[#f5efe6]/65">
+          © 2026 Saurdot Social Project · Built by Sahalaraja
+        </p>
       </div>
     </footer>
   );

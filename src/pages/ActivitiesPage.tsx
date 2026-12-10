@@ -27,53 +27,53 @@ export const ActivitiesPage: React.FC = () => {
   );
 
   return (
-    <div className="min-h-screen bg-[#f6efe4] pt-24 text-[#1b1314]">
-      {/* Warm Cultural Header */}
-      <section className="relative overflow-hidden bg-[#f6efe4] pb-12 pt-8">
+    <div className="min-h-screen bg-[#f6efe4] pt-16 text-[#1b1314]">
+      {/* Warm Cultural Header with Bold Red & Black Gorga Backdrop */}
+      <section className="relative overflow-hidden bg-[#f6efe4] pb-12 pt-16">
         <img
-          src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
+          src="/media/Gorga/processed/gorga-01-red-black-bold.svg"
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute -right-16 top-0 h-[440px] w-auto opacity-[0.08]"
+          className="pointer-events-none absolute -left-24 top-1/2 hidden h-[520px] w-auto -translate-y-1/2 -scale-x-100 object-contain opacity-[0.16] md:block"
+        />
+        <img
+          src="/media/Gorga/processed/gorga-01-red-black-bold.svg"
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-4 top-1/2 h-[540px] w-auto -translate-y-1/2 object-contain opacity-[0.46] sm:right-4"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#f6efe4]/90 via-[#f6efe4]/70 to-transparent"
         />
 
-        <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-12">
-          <div className="lg:col-span-8">
-            <span className="font-mono-editorial text-xs font-bold uppercase tracking-[0.24em] text-[#9e2a2b]">
-              {t(UI_LABELS.activities.pageTag)}
-            </span>
-            <h1 className="font-display mt-2 text-4xl font-black text-[#1b1314] sm:text-5xl">
-              {t(UI_LABELS.activities.pageTitle)}
-            </h1>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#3a2a2c]">
-              {t(UI_LABELS.activities.pageDesc)}
-            </p>
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+          <span className="font-mono-editorial text-xs font-bold uppercase tracking-[0.24em] text-[#9e2a2b]">
+            {t(UI_LABELS.activities.pageTag)}
+          </span>
+          <h1 className="font-display mt-2 text-2xl font-black tracking-tight text-[#1b1314] sm:text-4xl md:whitespace-nowrap lg:text-[2.75rem]">
+            {t(UI_LABELS.activities.pageTitle)}
+          </h1>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#3a2a2c]">
+            {t(UI_LABELS.activities.pageDesc)}
+          </p>
 
-            {/* Category Filters */}
-            <div className="mt-8 flex flex-wrap gap-2.5">
-              {categories.map((cat) => (
-                <button
-                  key={cat.key}
-                  type="button"
-                  onClick={() => setFilter(cat.key)}
-                  className={`rounded-full px-4 py-2 text-xs font-bold uppercase tracking-wider transition sm:text-sm ${
-                    filter === cat.key
-                      ? 'bg-[#9e2a2b] text-[#f5efe6] shadow-md shadow-[#9e2a2b]/25'
-                      : 'border border-[#9e2a2b]/30 bg-[#fffaf2] text-[#2d2123] hover:border-[#9e2a2b] hover:text-[#9e2a2b]'
-                  }`}
-                >
-                  {t(cat.label)}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div className="hidden lg:col-span-4 lg:block">
-            <img
-              src="/media/Gorga/Ornamen Tambahan & Desain/02_Gorga_Tiga_Motif_Warna.svg"
-              alt="Ornamen Gorga Batak"
-              className="w-full rounded-2xl border border-[#9e2a2b]/20 shadow-md"
-            />
+          {/* Category Filters */}
+          <div className="mt-8 flex flex-wrap gap-2.5">
+            {categories.map((cat) => (
+              <button
+                key={cat.key}
+                type="button"
+                onClick={() => setFilter(cat.key)}
+                className={`rounded-full px-4 py-2 text-xs font-bold uppercase tracking-wider transition sm:text-sm ${
+                  filter === cat.key
+                    ? 'bg-[#9e2a2b] text-[#f5efe6] shadow-md shadow-[#9e2a2b]/25'
+                    : 'border border-[#9e2a2b]/30 bg-[#fffaf2] text-[#2d2123] hover:border-[#9e2a2b] hover:text-[#9e2a2b]'
+                }`}
+              >
+                {t(cat.label)}
+              </button>
+            ))}
           </div>
         </div>
       </section>
