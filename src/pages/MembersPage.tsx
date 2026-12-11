@@ -17,15 +17,15 @@ const MemberCard: React.FC<{ member: MemberItem; index: number }> = ({ member, i
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
       transition={{ delay: (index % 4) * 0.05 }}
-      className="group relative flex flex-col items-center"
+      className="group relative flex h-full flex-col items-center"
     >
       {/* Subtle Lanyard Strap & Clasp */}
-      <div className="h-6 w-8 rounded-t-sm bg-gradient-to-b from-[#7a1f22] to-[#b83a3a] opacity-90" />
-      <div className="z-10 -mt-1 h-3 w-5 rounded-full border-2 border-[#d4a359] bg-[#1a0c0e]" />
+      <div className="h-6 w-8 shrink-0 rounded-t-sm bg-gradient-to-b from-[#7a1f22] to-[#b83a3a] opacity-90" />
+      <div className="z-10 -mt-1 h-3 w-5 shrink-0 rounded-full border-2 border-[#d4a359] bg-[#1a0c0e]" />
 
       {/* ID Card Frame */}
-      <div className="-mt-1.5 w-full overflow-hidden rounded-2xl border border-[#9e2a2b]/20 bg-[#fffaf2] p-3.5 text-[#1b1314] shadow-xl transition duration-300 group-hover:-translate-y-1.5">
-        <div className="mx-auto mb-3 h-2.5 w-14 rounded-full bg-[#1b1314]/15" />
+      <div className="-mt-1.5 flex w-full flex-1 flex-col overflow-hidden rounded-2xl border border-[#9e2a2b]/20 bg-[#fffaf2] p-3.5 text-[#1b1314] shadow-xl transition duration-300 group-hover:-translate-y-1.5">
+        <div className="mx-auto mb-3 h-2.5 w-14 shrink-0 rounded-full bg-[#1b1314]/15" />
 
         <div className="relative overflow-hidden rounded-xl bg-[#1b0e10]">
           <img
@@ -55,15 +55,17 @@ const MemberCard: React.FC<{ member: MemberItem; index: number }> = ({ member, i
           )}
         </div>
 
-        <div className="mt-4 px-1 pb-2 text-center">
-          <h3 className="font-display text-xl font-black tracking-tight text-[#1b1314]">
-            {member.name}
-          </h3>
-          <p className="mt-1 text-sm font-bold text-[#9e2a2b]">{t(member.role)}</p>
-          {isPlaceholder && (
-            <p className="mt-1.5 text-[11px] text-[#6b4f52]">{t(UI_LABELS.members.gen2Soon)}</p>
-          )}
-          <p className="font-mono-editorial mt-2 text-[10px] uppercase tracking-[0.22em] text-[#1b1314]/55">
+        <div className="mt-4 flex flex-1 flex-col justify-between px-1 pb-2 text-center">
+          <div>
+            <h3 className="font-display flex min-h-[3rem] items-center justify-center text-lg font-black leading-snug tracking-tight text-[#1b1314] xl:text-xl">
+              {member.name}
+            </h3>
+            <p className="mt-1 text-sm font-bold text-[#9e2a2b]">{t(member.role)}</p>
+            {isPlaceholder && (
+              <p className="mt-1.5 text-[11px] text-[#6b4f52]">{t(UI_LABELS.members.gen2Soon)}</p>
+            )}
+          </div>
+          <p className="font-mono-editorial mt-3 text-[10px] uppercase tracking-[0.22em] text-[#1b1314]/55">
             Saurdot • Satahi • Saoloan
           </p>
         </div>

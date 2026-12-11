@@ -55,7 +55,7 @@ export const UI_LABELS = {
       en: 'Saurdot, Satahi, Saoloan',
     },
     mottoSubtitle: {
-      id: 'Se-iya, sekata, sehati, dan saling menopang dalam aksi nyata bagi generasi muda dan masyarakat.',
+      id: 'Sehati, sekata, dan saling menopang dalam aksi nyata bagi generasi muda dan masyarakat.',
       en: 'United in voice, heart, and mutual support through meaningful action for youth and society.',
     },
     rumahBolonTitle: {
@@ -244,7 +244,7 @@ export const UI_LABELS = {
 
 export const CONTACT_INFO = {
   email: 'saurdotsocialproject@gmail.com',
-  contactPerson: '081805500113',
+  contactPerson: '0818-0550-0113',
   instagramHandle: '@saurdotproject',
   instagramUrl: 'https://instagram.com/saurdotproject',
   base: 'SMAN 2 Lintongnihuta, Desa Siponjot-Silaban, Kec. Lintong Nihuta, Kab. Humbang Hasudutan, Sumatera Utara',
