@@ -58,11 +58,18 @@ export const ContactPage: React.FC = () => {
           <img
             src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
             alt=""
+            width={736}
+            height={1042}
+            decoding="async"
             className="h-[360px] w-auto select-none object-contain opacity-[0.26]"
           />
           <img
             src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
             alt=""
+            width={736}
+            height={1042}
+            loading="lazy"
+            decoding="async"
             className="h-[360px] w-auto select-none object-contain opacity-[0.26]"
           />
         </div>
@@ -75,11 +82,18 @@ export const ContactPage: React.FC = () => {
           <img
             src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
             alt=""
+            width={736}
+            height={1042}
+            decoding="async"
             className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.26]"
           />
           <img
             src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
             alt=""
+            width={736}
+            height={1042}
+            loading="lazy"
+            decoding="async"
             className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.26]"
           />
         </div>

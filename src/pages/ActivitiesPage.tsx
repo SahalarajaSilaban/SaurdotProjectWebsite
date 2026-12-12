@@ -33,6 +33,9 @@ export const ActivitiesPage: React.FC = () => {
         <img
           src="/media/Gorga/Ornamen Tambahan & Desain/bgKegiatan.png"
           alt=""
+          width={1707}
+          height={576}
+          decoding="async"
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 h-full w-full select-none object-cover object-right opacity-95"
         />
@@ -90,8 +93,14 @@ export const ActivitiesPage: React.FC = () => {
                 {/* Photo Collage Header */}
                 <div className="relative overflow-hidden">
                   <img
-                    src={activity.coverImage}
+                    src={activity.coverThumb}
+                    srcSet={`${activity.coverThumb} 720w, ${activity.coverImage} 1600w`}
+                    sizes="(max-width: 768px) 94vw, 540px"
                     alt={t(activity.title)}
+                    width={720}
+                    height={450}
+                    loading="lazy"
+                    decoding="async"
                     className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
@@ -112,8 +121,12 @@ export const ActivitiesPage: React.FC = () => {
                     {activity.photos.slice(1, 5).map((photo, idx) => (
                       <img
                         key={idx}
-                        src={photo.src}
+                        src={photo.thumbSrc}
                         alt={t(photo.caption)}
+                        width={360}
+                        height={225}
+                        loading="lazy"
+                        decoding="async"
                         className="aspect-[16/10] w-full rounded-sm object-cover opacity-90 transition group-hover:opacity-100"
                       />
                     ))}

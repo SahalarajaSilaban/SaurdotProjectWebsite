@@ -114,6 +114,10 @@ export const GorgaBackdrop: React.FC<{
     <img
       src={srcMap[tone]}
       alt=""
+      width={tone === 'gold' ? 736 : 1210}
+      height={tone === 'gold' ? 1042 : 1713}
+      loading="lazy"
+      decoding="async"
       aria-hidden="true"
       className={`pointer-events-none select-none object-contain ${className}`}
     />

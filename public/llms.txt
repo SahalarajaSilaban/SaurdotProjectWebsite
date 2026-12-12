@@ -1,0 +1,16 @@
+# Saurdot
+
+> Saurdot (*Saurdot, Satahi, Saoloan*) is a youth-led social and educational community founded in 2025 at SMAN 2 Lintongnihuta (Desa Siponjot-Silaban, Kec. Lintong Nihuta, Kab. Humbang Hasundutan, Sumatera Utara, Indonesia). Rooted in Batak cultural heritage and the Rumah Bolon philosophy, Saurdot empowers youth through interactive school visits, Sunday school fellowship, and community engagement.
+
+## Pages
+
+- [Home](https://saurdot.site/): Overview of Saurdot, motto (*Saurdot, Satahi, Saoloan*), Rumah Bolon philosophy, Vision & Mission, and community goals.
+- [About](https://saurdot.site/about): The origin story of Saurdot at SMAN 2 Lintongnihuta and the community's three movement pillars.
+- [Activities](https://saurdot.site/activities): Documented catalog of social and educational outreach programs, including *Saurdot Goes to School — UPT SD Negeri 021 Saitnihuta* (22 August 2025) and *Kunjungan Sekolah Minggu — HKBP Sirisirisi* (16 November 2025).
+- [Members](https://saurdot.site/members): Community roster across generations — Saurdot 1.0 (Angkatan XII) and Saurdot 2.0 (Angkatan XIII).
+- [Contact](https://saurdot.site/contact): Direct collaboration & inquiry form, phone (`0818-0550-0113`), and email (`saurdotsocialproject@gmail.com`).
+
+## Official Links
+
+- [Instagram (@saurdotproject)](https://instagram.com/saurdotproject)
+- [Sitemap](https://saurdot.site/sitemap.xml)

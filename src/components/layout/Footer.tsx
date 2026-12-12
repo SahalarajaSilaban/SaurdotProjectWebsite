@@ -17,6 +17,10 @@ export const Footer: React.FC = () => {
           <img
             src={HERO_LOGO_CONFIG.navbarLogoSrc}
             alt="SAURDOT Satahi Saoloan"
+            width={580}
+            height={180}
+            loading="lazy"
+            decoding="async"
             className="h-auto w-60 object-contain sm:w-72 md:w-[290px]"
           />
           <p className="font-mono-editorial mt-5 pl-1 text-xs tracking-wider text-[#d4a359]">
@@ -25,9 +29,9 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="space-y-3">
-          <h4 className="font-mono-editorial text-xs font-bold uppercase tracking-[0.2em] text-[#d4a359]">
+          <p className="font-mono-editorial text-xs font-bold uppercase tracking-[0.2em] text-[#d4a359]">
             Navigasi / Navigation
-          </h4>
+          </p>
           <ul className="space-y-2 text-sm text-[#f5efe6]/80">
             <li>
               <Link to="/" className="transition hover:text-[#f5efe6]">
@@ -58,9 +62,9 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="space-y-3">
-          <h4 className="font-mono-editorial text-xs font-bold uppercase tracking-[0.2em] text-[#d4a359]">
+          <p className="font-mono-editorial text-xs font-bold uppercase tracking-[0.2em] text-[#d4a359]">
             {t(UI_LABELS.nav.contact)}
-          </h4>
+          </p>
           <div className="space-y-2.5 text-sm text-[#f5efe6]/80">
             <a
               href={`mailto:${CONTACT_INFO.email}`}

@@ -4,6 +4,7 @@ export type ActivityCategory = 'education' | 'social' | 'culture';
 
 export interface ActivityPhoto {
   src: string;
+  thumbSrc: string;
   caption: LocalizedText;
 }
 
@@ -18,44 +19,45 @@ export interface ActivityItem {
   story: LocalizedText;
   quote?: LocalizedText;
   coverImage: string;
+  coverThumb: string;
   photos: ActivityPhoto[];
 }
 
-const SAITNIHUTA_FILES = [
-  'IMG_9372.jpg.jpeg',
-  'IMG_9387.JPG.jpeg',
-  'IMG_9388.JPG.jpeg',
-  'IMG_9395.JPG.jpeg',
-  'IMG_9398.JPG.jpeg',
-  'IMG_9403.JPG.jpeg',
-  'IMG_9422 (1).JPG.jpeg',
-  'IMG_9458.JPG.jpeg',
-  'IMG_9469 (1).JPG.jpeg',
-  'IMG_9490.JPG.jpeg',
-  'IMG_9492 (1).JPG.jpeg',
-  'IMG_9513.JPG.jpeg',
-  'IMG_9556 (1).JPG.jpeg',
-  'IMG_9559.JPG.jpeg',
-  'IMG_9644.JPG.jpeg',
+const SAITNIHUTA_STEMS = [
+  'IMG_9372',
+  'IMG_9387',
+  'IMG_9388',
+  'IMG_9395',
+  'IMG_9398',
+  'IMG_9403',
+  'IMG_9422 (1)',
+  'IMG_9458',
+  'IMG_9469 (1)',
+  'IMG_9490',
+  'IMG_9492 (1)',
+  'IMG_9513',
+  'IMG_9556 (1)',
+  'IMG_9559',
+  'IMG_9644',
 ];
 
-const SIRISIRISI_FILES = [
-  'DSC00589.JPG.jpeg',
-  'DSC00606.JPG.jpeg',
-  'DSC00616.JPG.jpeg',
-  'DSC00639.JPG.jpeg',
-  'DSC00673.JPG.jpeg',
-  'DSC00698.JPG.jpeg',
-  'DSC00712.JPG.jpeg',
-  'DSC00737.JPG.jpeg',
-  'DSC00752.JPG.jpeg',
-  'DSC00801.JPG.jpeg',
-  'DSC00824.JPG.jpeg',
-  'DSC00832.JPG.jpeg',
-  'DSC00835.JPG.jpeg',
-  'DSC00903.JPG.jpeg',
-  'DSC00919.JPG.jpeg',
-  'DSC00936.JPG.jpeg',
+const SIRISIRISI_STEMS = [
+  'DSC00589',
+  'DSC00606',
+  'DSC00616',
+  'DSC00639',
+  'DSC00673',
+  'DSC00698',
+  'DSC00712',
+  'DSC00737',
+  'DSC00752',
+  'DSC00801',
+  'DSC00824',
+  'DSC00832',
+  'DSC00835',
+  'DSC00903',
+  'DSC00919',
+  'DSC00936',
 ];
 
 export const ACTIVITIES_DATA: ActivityItem[] = [
@@ -87,9 +89,11 @@ export const ACTIVITIES_DATA: ActivityItem[] = [
       id: '“Bersama kita kuat, bersama kita tak terkalahkan.”',
       en: '“Together we are strong, together we are unstoppable.”',
     },
-    coverImage: encodeURI(`/media/activities/saitnihuta/${SAITNIHUTA_FILES[0]}`),
-    photos: SAITNIHUTA_FILES.map((file, idx) => ({
-      src: encodeURI(`/media/activities/saitnihuta/${file}`),
+    coverImage: encodeURI(`/media/activities/saitnihuta/${SAITNIHUTA_STEMS[0]}.webp`),
+    coverThumb: encodeURI(`/media/activities/saitnihuta/${SAITNIHUTA_STEMS[0]}-sm.webp`),
+    photos: SAITNIHUTA_STEMS.map((stem, idx) => ({
+      src: encodeURI(`/media/activities/saitnihuta/${stem}.webp`),
+      thumbSrc: encodeURI(`/media/activities/saitnihuta/${stem}-sm.webp`),
       caption: {
         id: `Dokumentasi kegiatan Saurdot Goes to School di UPT SD Negeri 021 Saitnihuta (#${idx + 1}).`,
         en: `Saurdot Goes to School documentation at UPT SD Negeri 021 Saitnihuta (#${idx + 1}).`,
@@ -124,9 +128,11 @@ export const ACTIVITIES_DATA: ActivityItem[] = [
       id: '“Menumbuhkan kepedulian, iman, dan sukacita dalam kebersamaan.”',
       en: '“Nurturing compassion, faith, and joy together.”',
     },
-    coverImage: encodeURI(`/media/activities/HKBP Sirisirisi/${SIRISIRISI_FILES[0]}`),
-    photos: SIRISIRISI_FILES.map((file, idx) => ({
-      src: encodeURI(`/media/activities/HKBP Sirisirisi/${file}`),
+    coverImage: encodeURI(`/media/activities/HKBP Sirisirisi/${SIRISIRISI_STEMS[0]}.webp`),
+    coverThumb: encodeURI(`/media/activities/HKBP Sirisirisi/${SIRISIRISI_STEMS[0]}-sm.webp`),
+    photos: SIRISIRISI_STEMS.map((stem, idx) => ({
+      src: encodeURI(`/media/activities/HKBP Sirisirisi/${stem}.webp`),
+      thumbSrc: encodeURI(`/media/activities/HKBP Sirisirisi/${stem}-sm.webp`),
       caption: {
         id: `Momen kebersamaan di Sekolah Minggu HKBP Sirisirisi (#${idx + 1}).`,
         en: `Fellowship moment at HKBP Sirisirisi Sunday School (#${idx + 1}).`,

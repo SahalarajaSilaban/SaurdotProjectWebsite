@@ -29,6 +29,9 @@ export const AboutPage: React.FC = () => {
             <img
               src="/media/Gorga/Ornamen Tambahan & Desain/02_Gorga_Tiga_Motif_Warna.svg"
               alt="Motif Gorga Batak"
+              width={600}
+              height={364}
+              decoding="async"
               className="w-full rounded-2xl border border-[#9e2a2b]/20 shadow-md"
             />
           </div>
@@ -92,6 +95,10 @@ export const AboutPage: React.FC = () => {
         <img
           src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
           alt=""
+          width={736}
+          height={1042}
+          loading="lazy"
+          decoding="async"
           aria-hidden="true"
           className="pointer-events-none absolute -left-20 bottom-0 h-[440px] w-auto opacity-[0.07]"
         />

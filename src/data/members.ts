@@ -32,7 +32,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Gabriel D. S. Silaban', ['6.png', '7.png', '8.png']),
+    photos: buildGen1Paths('Gabriel D. S. Silaban', ['6.webp', '7.webp', '8.webp']),
   },
   {
     id: 'mauritz-napitupulu',
@@ -43,7 +43,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Mauritz M. Napitupulu', ['3.png', '4.png', '5.png']),
+    photos: buildGen1Paths('Mauritz M. Napitupulu', ['3.webp', '4.webp', '5.webp']),
   },
   {
     id: 'laudya-manalu',
@@ -54,7 +54,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Laudya M. Manalu', ['45.png', '46.png', '48.png']),
+    photos: buildGen1Paths('Laudya M. Manalu', ['45.webp', '46.webp', '48.webp']),
   },
   {
     id: 'michelle-tambunan',
@@ -65,7 +65,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Michelle A. A. Tambunan', ['37.png', '38.png', '39.png']),
+    photos: buildGen1Paths('Michelle A. A. Tambunan', ['37.webp', '38.webp', '39.webp']),
   },
   {
     id: 'bagas-nainggolan',
@@ -76,7 +76,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Bagas Y. Nainggolan', ['30.png', '31.png']),
+    photos: buildGen1Paths('Bagas Y. Nainggolan', ['30.webp', '31.webp']),
   },
   {
     id: 'chandro-nababan',
@@ -88,10 +88,10 @@ export const MEMBERS_DATA: MemberItem[] = [
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
     photos: buildGen1Paths('Chandro V. S. Nababan', [
-      'SaveInta.com_539387905_17843565738560841_1595758762740183841_n.jpg',
-      'SaveInta.com_539611150_17843565735560841_1486688701599995999_n.jpg',
-      'SaveInta.com_539923176_17843565756560841_4455286451761860304_n.jpg',
-      'SaveInta.com_539970615_17843565747560841_6459230058821319860_n.jpg',
+      'SaveInta.com_539387905_17843565738560841_1595758762740183841_n.webp',
+      'SaveInta.com_539611150_17843565735560841_1486688701599995999_n.webp',
+      'SaveInta.com_539923176_17843565756560841_4455286451761860304_n.webp',
+      'SaveInta.com_539970615_17843565747560841_6459230058821319860_n.webp',
     ]),
   },
   {
@@ -103,7 +103,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Karen N. Panjaitan', ['41.png', '42.png', '43.png']),
+    photos: buildGen1Paths('Karen N. Panjaitan', ['41.webp', '42.webp', '43.webp']),
   },
   {
     id: 'ruth-sihombing',
@@ -114,7 +114,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Ruth C. Sihombing', ['49.png', '50.png', '51.png']),
+    photos: buildGen1Paths('Ruth C. Sihombing', ['49.webp', '50.webp', '51.webp']),
   },
 
   // ============ SAURDOT 2.0 (GEN 2) ============

@@ -50,6 +50,9 @@ export const Navbar: React.FC = () => {
           <img
             src={HERO_LOGO_CONFIG.navbarLogoSrc}
             alt="SAURDOT Satahi Saoloan"
+            width={580}
+            height={180}
+            decoding="async"
             className="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03] sm:h-11"
           />
         </Link>

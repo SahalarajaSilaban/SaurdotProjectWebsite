@@ -31,6 +31,10 @@ const MemberCard: React.FC<{ member: MemberItem; index: number }> = ({ member, i
           <img
             src={currentSrc}
             alt={member.name}
+            width={1000}
+            height={1250}
+            loading="lazy"
+            decoding="async"
             className="aspect-[4/5] w-full object-cover transition duration-500 group-hover:scale-105"
           />
           <span className="font-mono-editorial absolute right-2.5 top-2.5 rounded-full bg-[#180c0e]/85 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#f3d194]">
@@ -88,6 +92,9 @@ export const MembersPage: React.FC = () => {
         <img
           src="/media/Gorga/Ornamen Tambahan & Desain/bgAnggota.png"
           alt=""
+          width={1527}
+          height={640}
+          decoding="async"
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 h-full w-full select-none object-cover object-center opacity-75 mix-blend-multiply contrast-[1.12]"
         />
@@ -139,6 +146,10 @@ export const MembersPage: React.FC = () => {
           <img
             src="/media/Gorga/processed/gorga-01-lineart-gold.svg"
             alt=""
+            width={736}
+            height={1042}
+            loading="lazy"
+            decoding="async"
             aria-hidden="true"
             className="pointer-events-none absolute -left-24 top-12 h-[540px] w-auto opacity-[0.09]"
           />
@@ -170,6 +181,10 @@ export const MembersPage: React.FC = () => {
           <img
             src="/media/Gorga/processed/gorga-05-simetris-crimson.svg"
             alt=""
+            width={1210}
+            height={1713}
+            loading="lazy"
+            decoding="async"
             aria-hidden="true"
             className="pointer-events-none absolute -right-24 top-16 h-[560px] w-auto opacity-[0.07]"
           />

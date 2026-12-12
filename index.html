@@ -54,12 +54,35 @@
         ]
       }
     </script>
+    <!-- Preload Hero LCP Ornament Image -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/svg+xml"
+      href="/media/Gorga/processed/gorga-05-simetris-cream.svg"
+      fetchpriority="high"
+    />
+
+    <!-- Non-Render-Blocking, CSP-Safe Google Fonts (trimmed to used weights only) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,800;1,9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700;1,9..144,900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
     />
+    <link
+      id="google-fonts-sheet"
+      rel="stylesheet"
+      media="print"
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700;1,9..144,900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700;1,9..144,900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      />
+    </noscript>
   </head>
   <body class="bg-[#f6efe4] text-[#1b1314] antialiased selection:bg-[#b83a3a] selection:text-[#f5efe6]">
     <div id="root"></div>

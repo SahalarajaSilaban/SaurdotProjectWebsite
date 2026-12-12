@@ -45,10 +45,39 @@ function gen2PhotosPlugin(): Plugin {
 export default defineConfig({
   plugins: [react(), tailwindcss(), gen2PhotosPlugin()],
   build: {
+    sourcemap: true,
+    modulePreload: {
+      resolveDependencies: (_filename, deps) =>
+        deps.filter((dep) => !dep.includes('three-vendor')),
+    },
     rollupOptions: {
       output: {
-        manualChunks: {
-          'three-vendor': ['three', '@react-three/fiber', '@react-three/drei'],
+        manualChunks(id) {
+          if (
+            id.includes('\0vite/preload-helper') ||
+            id.includes('\0commonjsHelpers') ||
+            id.includes('node_modules/react/') ||
+            id.includes('node_modules\\react\\') ||
+            id.includes('node_modules/react-dom/') ||
+            id.includes('node_modules\\react-dom\\') ||
+            id.includes('node_modules/scheduler/') ||
+            id.includes('node_modules\\scheduler\\') ||
+            id.includes('node_modules/react-router') ||
+            id.includes('node_modules\\react-router')
+          ) {
+            return 'react-vendor';
+          }
+          if (
+            id.includes('node_modules/three/') ||
+            id.includes('node_modules\\three\\') ||
+            id.includes('node_modules/@react-three/') ||
+            id.includes('node_modules\\@react-three\\') ||
+            id.includes('node_modules/three-stdlib/') ||
+            id.includes('node_modules\\three-stdlib\\')
+          ) {
+            return 'three-vendor';
+          }
+          return undefined;
         },
       },
     },

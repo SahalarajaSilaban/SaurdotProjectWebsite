@@ -2,7 +2,8 @@ import type { LocalizedText } from '../context/LanguageContext';
 
 export const HERO_LOGO_CONFIG = {
   svgSrc: '/media/logo/LogoFor3D-vector.svg',
-  navbarLogoSrc: '/media/logo/LogoKiriAtas-clean.png',
+  fallbackLogoSrc: '/media/logo/LogoFor3D-fallback.webp',
+  navbarLogoSrc: '/media/logo/LogoKiriAtas-clean.webp',
 };
 
 export const AKSARA_BATAK_SVGS = [

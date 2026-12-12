@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "name": "Saurdot — Satahi Saoloan",
+  "url": "https://saurdot.site",
+  "description": "Youth-led social and educational community rooted in Batak heritage from SMAN 2 Lintongnihuta, North Sumatra.",
+  "llms_txt": "https://saurdot.site/llms.txt",
+  "sitemap": "https://saurdot.site/sitemap.xml",
+  "contact": {
+    "email": "saurdotsocialproject@gmail.com",
+    "url": "https://saurdot.site/contact"
+  },
+  "resources": [
+    { "path": "/", "title": "Home — Saurdot Satahi Saoloan" },
+    { "path": "/about", "title": "About Saurdot" },
+    { "path": "/activities", "title": "Activities & Outreach Catalog" },
+    { "path": "/members", "title": "Community Members (Saurdot 1.0 & 2.0)" },
+    { "path": "/contact", "title": "Contact & Collaboration" }
+  ]
+}

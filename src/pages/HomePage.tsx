@@ -18,22 +18,27 @@ export const HomePage: React.FC = () => {
 
   const saitnihuta = ACTIVITIES_DATA[0];
   const sirisirisi = ACTIVITIES_DATA[1];
+  const saitnihutaGoalsPolaroid =
+    saitnihuta.photos.find((p) => p.src.includes('IMG_9469')) ?? saitnihuta.photos[3];
 
   const featuredPhotos = [
     {
-      src: saitnihuta.photos[0].src,
+      src: saitnihuta.photos[0].thumbSrc,
+      hdSrc: saitnihuta.photos[0].src,
       caption: saitnihuta.title,
       date: saitnihuta.date,
       tilt: '-rotate-2',
     },
     {
-      src: sirisirisi.photos[0].src,
+      src: sirisirisi.photos[0].thumbSrc,
+      hdSrc: sirisirisi.photos[0].src,
       caption: sirisirisi.title,
       date: sirisirisi.date,
       tilt: 'rotate-2',
     },
     {
-      src: saitnihuta.photos[3]?.src ?? saitnihuta.coverImage,
+      src: saitnihutaGoalsPolaroid?.thumbSrc ?? saitnihuta.coverThumb,
+      hdSrc: saitnihutaGoalsPolaroid?.src ?? saitnihuta.coverImage,
       caption: saitnihuta.title,
       date: saitnihuta.date,
       tilt: '-rotate-1',
@@ -55,6 +60,10 @@ export const HomePage: React.FC = () => {
         <img
           src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
           alt=""
+          width={736}
+          height={1042}
+          loading="lazy"
+          decoding="async"
           aria-hidden="true"
           className="pointer-events-none absolute -right-24 top-10 h-[520px] w-auto opacity-[0.09]"
         />
@@ -110,7 +119,13 @@ export const HomePage: React.FC = () => {
             <div className={`polaroid-frame rounded-sm transition duration-300 hover:rotate-0 ${featuredPhotos[0].tilt}`}>
               <img
                 src={featuredPhotos[0].src}
+                srcSet={`${featuredPhotos[0].src} 720w, ${featuredPhotos[0].hdSrc} 1600w`}
+                sizes="(max-width: 640px) 90vw, 420px"
                 alt={t(featuredPhotos[0].caption)}
+                width={720}
+                height={450}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[16/10] w-full object-cover"
               />
               <div className="mt-3 flex items-center justify-between gap-2 px-1">
@@ -126,7 +141,13 @@ export const HomePage: React.FC = () => {
             <div className={`polaroid-frame rounded-sm transition duration-300 hover:rotate-0 sm:mt-4 lg:ml-8 ${featuredPhotos[1].tilt}`}>
               <img
                 src={featuredPhotos[1].src}
+                srcSet={`${featuredPhotos[1].src} 720w, ${featuredPhotos[1].hdSrc} 1600w`}
+                sizes="(max-width: 640px) 90vw, 420px"
                 alt={t(featuredPhotos[1].caption)}
+                width={720}
+                height={450}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[16/10] w-full object-cover"
               />
               <div className="mt-3 flex items-center justify-between gap-2 px-1">
@@ -226,6 +247,10 @@ export const HomePage: React.FC = () => {
         <img
           src="/media/Gorga/processed/gorga-05-simetris-crimson.svg"
           alt=""
+          width={1210}
+          height={1713}
+          loading="lazy"
+          decoding="async"
           aria-hidden="true"
           className="pointer-events-none absolute -left-24 top-1/2 h-[560px] w-auto -translate-y-1/2 opacity-[0.07]"
         />
@@ -240,7 +265,13 @@ export const HomePage: React.FC = () => {
             <div className="polaroid-frame rotate-1 rounded-sm transition hover:rotate-0">
               <img
                 src={featuredPhotos[2].src}
+                srcSet={`${featuredPhotos[2].src} 720w, ${featuredPhotos[2].hdSrc} 1600w`}
+                sizes="(max-width: 640px) 90vw, 460px"
                 alt={t(featuredPhotos[2].caption)}
+                width={720}
+                height={540}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[4/3] w-full object-cover"
               />
               <div className="mt-3 px-1">

@@ -89,6 +89,9 @@ export const ActivityGalleryModal: React.FC<ActivityGalleryModalProps> = ({
               <img
                 src={currentPhoto.src}
                 alt={t(currentPhoto.caption)}
+                width={1600}
+                height={1000}
+                decoding="async"
                 className="aspect-[16/10] w-full object-cover"
               />
 
@@ -141,8 +144,12 @@ export const ActivityGalleryModal: React.FC<ActivityGalleryModalProps> = ({
                     }`}
                   >
                     <img
-                      src={photo.src}
+                      src={photo.thumbSrc}
                       alt={t(photo.caption)}
+                      width={160}
+                      height={112}
+                      loading="lazy"
+                      decoding="async"
                       className="h-14 w-20 object-cover"
                     />
                   </button>
