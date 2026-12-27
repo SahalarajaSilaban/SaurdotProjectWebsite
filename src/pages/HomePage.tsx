@@ -1,9 +1,16 @@
 import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Sparkles, Compass, Target } from 'lucide-react';
+import { ArrowRight, Compass, Target } from 'lucide-react';
 import { Saurdot3DHero } from '../components/hero/Saurdot3DHero';
-import { GorgaBackdrop, RumahBolonEmblem, UlosDivider } from '../components/cultural/BatakMotifs';
+import {
+  GorgaBackdrop,
+  GorgaOutlinedButton,
+  JabuBolonGorgaBackdrop,
+  RumahBolonEmblem,
+  UlosDivider,
+} from '../components/cultural/BatakMotifs';
+import { InteractiveLogoPhilosophy } from '../components/cultural/InteractiveLogoPhilosophy';
 import { useLanguage } from '../context/LanguageContext';
 import { UI_LABELS } from '../data/siteContent';
 import { ACTIVITIES_DATA } from '../data/activities';
@@ -16,8 +23,12 @@ export const HomePage: React.FC = () => {
     identityRef.current?.scrollIntoView({ behavior: 'smooth' });
   };
 
-  const saitnihuta = ACTIVITIES_DATA[0];
-  const sirisirisi = ACTIVITIES_DATA[1];
+  const saitnihuta =
+    ACTIVITIES_DATA.find((a) => a.id === 'saurdot-goes-to-school-saitnihuta') ??
+    ACTIVITIES_DATA[0];
+  const sirisirisi =
+    ACTIVITIES_DATA.find((a) => a.id === 'kunjungan-sekolah-minggu-hkbp-sirisirisi') ??
+    ACTIVITIES_DATA[1];
   const saitnihutaGoalsPolaroid =
     saitnihuta.photos.find((p) => p.src.includes('IMG_9469')) ?? saitnihuta.photos[3];
 
@@ -52,11 +63,12 @@ export const HomePage: React.FC = () => {
 
       <UlosDivider variant="ulos" />
 
-      {/* Section 2: Warm Parchment Identity, Motto & Rumah Bolon + Real Activity Polaroids */}
+      {/* Section 2 (NEW): "Saurdot Satahi Saoloan" Slogan Philosophy Hook + Carved Gorga CTA Button */}
       <section
         ref={identityRef}
         className="relative overflow-hidden bg-[#f6efe4] py-20 text-[#1b1314] sm:py-28"
       >
+        {/* Boosted-visibility Batak Gorga accents on warm cream backdrop */}
         <img
           src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
           alt=""
@@ -65,98 +77,198 @@ export const HomePage: React.FC = () => {
           loading="lazy"
           decoding="async"
           aria-hidden="true"
-          className="pointer-events-none absolute -right-24 top-10 h-[520px] w-auto opacity-[0.09]"
+          className="pointer-events-none absolute -left-24 top-1/2 hidden h-[520px] w-auto -translate-y-1/2 select-none object-contain opacity-[0.18] md:block"
+        />
+        <img
+          src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
+          alt=""
+          width={736}
+          height={1042}
+          loading="lazy"
+          decoding="async"
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 top-1/2 hidden h-[520px] w-auto -translate-y-1/2 -scale-x-100 select-none object-contain opacity-[0.18] md:block"
+        />
+        <img
+          src="/media/Gorga/processed/gorga-05-simetris-crimson.svg"
+          alt=""
+          width={1210}
+          height={1713}
+          loading="lazy"
+          decoding="async"
+          aria-hidden="true"
+          className="pointer-events-none absolute left-1/2 top-1/2 h-[88%] w-auto -translate-x-1/2 -translate-y-1/2 select-none object-contain opacity-[0.10]"
         />
 
-        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12">
+        <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6">
           <motion.div
-            initial={{ opacity: 0, y: 24 }}
+            initial={{ opacity: 0, y: 22 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.6 }}
-            className="space-y-6 lg:col-span-7"
+            transition={{ duration: 0.65 }}
+            className="space-y-7"
           >
-            <span className="font-mono-editorial inline-flex items-center gap-2 rounded-full border border-[#9e2a2b]/30 bg-[#ebe0cf] px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#8e2426]">
-              <Sparkles className="h-3.5 w-3.5" />
-              {t(UI_LABELS.home.identityBadge)}
-            </span>
-
-            <div>
-              <h2 className="font-display text-4xl font-black tracking-wide text-[#1b1314] sm:text-6xl">
-                SAURDOT
+            {/* Bigger, Richer Royal Batak Display Hook */}
+            <div className="relative inline-block px-3 sm:px-6">
+              <span
+                aria-hidden="true"
+                className="font-slogan pointer-events-none absolute -left-2 -top-4 select-none text-4xl italic text-[#d4a359]/70 sm:-left-4 sm:-top-6 sm:text-6xl"
+              >
+                “
+              </span>
+              <h2 className="slogan-display-hook mx-auto py-2 text-5xl font-bold italic leading-[1.06] tracking-[0.015em] sm:text-7xl md:text-8xl lg:text-[6.25rem]">
+                {t(UI_LABELS.home.sloganTitle)}
               </h2>
-              <p className="font-display mt-2 text-2xl font-bold italic text-[#9e2a2b] sm:text-3xl">
-                “{t(UI_LABELS.home.mottoTitle)}”
-              </p>
+              <span
+                aria-hidden="true"
+                className="font-slogan pointer-events-none absolute -bottom-5 -right-2 select-none text-4xl italic text-[#d4a359]/70 sm:-bottom-7 sm:-right-4 sm:text-6xl"
+              >
+                ”
+              </span>
             </div>
 
-            <p className="text-base leading-relaxed text-[#2d2123] sm:text-lg">
-              {t(UI_LABELS.home.mottoSubtitle)}
+            {/* Bold & Elegant Slogan Philosophy Narrative */}
+            <p className="font-elegant-bold mx-auto max-w-3xl pt-1 text-2xl leading-[1.6] text-[#2a1416] sm:text-[1.7rem]">
+              {t(UI_LABELS.home.sloganBody)}
             </p>
 
-            {/* Rumah Bolon Cultural Card */}
-            <div className="relative overflow-hidden rounded-2xl border border-[#9e2a2b]/25 bg-[#fffaf2] p-6 shadow-md">
-              <div className="mb-3 flex items-center gap-3">
-                <RumahBolonEmblem className="h-8 w-11 text-[#9e2a2b]" />
-                <h3 className="font-display text-xl font-bold text-[#1b1314]">
-                  {t(UI_LABELS.home.rumahBolonTitle)}
-                </h3>
-              </div>
-              <p className="text-sm leading-relaxed text-[#3a2a2c] sm:text-base">
-                {t(UI_LABELS.home.rumahBolonBody)}
-              </p>
+            {/* Special Carved Batak Gorga Outlined Button -> Tentang (/about) */}
+            <div className="pt-3">
+              <GorgaOutlinedButton to="/about">
+                {t(UI_LABELS.home.sloganCta)}
+              </GorgaOutlinedButton>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      <UlosDivider variant="gorga" />
+
+      {/* Section 3 (OVERHAULED): Symmetrical Architectural Triptych Over Centered Vektor_Ornamen_Gorga_Batak */}
+      <section className="relative overflow-x-clip bg-[#efe5d5] py-16 text-[#1b1314] sm:py-24">
+        <JabuBolonGorgaBackdrop />
+
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+          {/* Centered Architectural Title */}
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-60px' }}
+            transition={{ duration: 0.55 }}
+            className="text-center"
+          >
+            <h2 className="font-display text-4xl font-black tracking-tight text-[#1b1314] sm:text-5xl lg:text-[3.35rem]">
+              {t(UI_LABELS.home.logoHeading)}
+            </h2>
+            <div className="mx-auto mt-3 flex items-center justify-center gap-2.5">
+              <span className="h-[1.5px] w-12 bg-gradient-to-r from-transparent to-[#9e2a2b]/60" />
+              <span className="h-2 w-2 rotate-45 border border-[#d4a359] bg-[#9e2a2b]" />
+              <span className="h-[1.5px] w-12 bg-gradient-to-l from-transparent to-[#9e2a2b]/60" />
             </div>
           </motion.div>
 
-          {/* Interspersed Real Activity Polaroid Collage */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.65 }}
-            className="grid gap-6 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1"
-          >
-            <div className={`polaroid-frame rounded-sm transition duration-300 hover:rotate-0 ${featuredPhotos[0].tilt}`}>
-              <img
-                src={featuredPhotos[0].src}
-                srcSet={`${featuredPhotos[0].src} 720w, ${featuredPhotos[0].hdSrc} 1600w`}
-                sizes="(max-width: 640px) 90vw, 420px"
-                alt={t(featuredPhotos[0].caption)}
-                width={720}
-                height={450}
-                loading="lazy"
-                decoding="async"
-                className="aspect-[16/10] w-full object-cover"
-              />
-              <div className="mt-3 flex items-center justify-between gap-2 px-1">
-                <p className="font-display text-sm font-bold text-[#1b1314]">
-                  {t(featuredPhotos[0].caption)}
-                </p>
-                <span className="font-mono-editorial shrink-0 text-[11px] text-[#7a1f22]">
-                  {t(featuredPhotos[0].date)}
-                </span>
+          {/* Balanced 3-Column Triptych: Polaroid #1 (Left) | Glowing Emblem + Idea Cloud (Center) | Polaroid #2 (Right) */}
+          <div className="mt-10 grid items-center gap-8 lg:grid-cols-12 lg:gap-6">
+            {/* Left Wing: Polaroid #1 */}
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: '-60px' }}
+              transition={{ duration: 0.6 }}
+              className="order-2 sm:mx-auto sm:w-full sm:max-w-sm lg:order-1 lg:col-span-4"
+            >
+              <div
+                className={`polaroid-frame rounded-sm transition duration-300 hover:rotate-0 ${featuredPhotos[0].tilt}`}
+              >
+                <img
+                  src={featuredPhotos[0].src}
+                  srcSet={`${featuredPhotos[0].src} 720w, ${featuredPhotos[0].hdSrc} 1600w`}
+                  sizes="(max-width: 640px) 90vw, 360px"
+                  alt={t(featuredPhotos[0].caption)}
+                  width={720}
+                  height={450}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full object-cover"
+                />
+                <div className="mt-3 flex items-center justify-between gap-2 px-1">
+                  <p className="font-display text-sm font-bold text-[#1b1314]">
+                    {t(featuredPhotos[0].caption)}
+                  </p>
+                  <span className="font-mono-editorial shrink-0 text-[11px] text-[#7a1f22]">
+                    {t(featuredPhotos[0].date)}
+                  </span>
+                </div>
               </div>
-            </div>
+            </motion.div>
 
-            <div className={`polaroid-frame rounded-sm transition duration-300 hover:rotate-0 sm:mt-4 lg:ml-8 ${featuredPhotos[1].tilt}`}>
-              <img
-                src={featuredPhotos[1].src}
-                srcSet={`${featuredPhotos[1].src} 720w, ${featuredPhotos[1].hdSrc} 1600w`}
-                sizes="(max-width: 640px) 90vw, 420px"
-                alt={t(featuredPhotos[1].caption)}
-                width={720}
-                height={450}
-                loading="lazy"
-                decoding="async"
-                className="aspect-[16/10] w-full object-cover"
-              />
-              <div className="mt-3 flex items-center justify-between gap-2 px-1">
-                <p className="font-display text-sm font-bold text-[#1b1314]">
-                  {t(featuredPhotos[1].caption)}
-                </p>
-                <span className="font-mono-editorial shrink-0 text-[11px] text-[#7a1f22]">
-                  {t(featuredPhotos[1].date)}
-                </span>
+            {/* Center Heart: Interactive Glowing Jabu Bolon & Gorga Emblem Anchored on the Gorga Medallion */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: '-60px' }}
+              transition={{ duration: 0.6 }}
+              className="relative z-30 order-1 flex flex-col items-center justify-center py-2 lg:order-2 lg:col-span-4"
+            >
+              <InteractiveLogoPhilosophy align="center" size="lg" />
+            </motion.div>
+
+            {/* Right Wing: Polaroid #2 */}
+            <motion.div
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: '-60px' }}
+              transition={{ duration: 0.6 }}
+              className="order-3 sm:mx-auto sm:w-full sm:max-w-sm lg:col-span-4"
+            >
+              <div
+                className={`polaroid-frame rounded-sm transition duration-300 hover:rotate-0 ${featuredPhotos[1].tilt}`}
+              >
+                <img
+                  src={featuredPhotos[1].src}
+                  srcSet={`${featuredPhotos[1].src} 720w, ${featuredPhotos[1].hdSrc} 1600w`}
+                  sizes="(max-width: 640px) 90vw, 360px"
+                  alt={t(featuredPhotos[1].caption)}
+                  width={720}
+                  height={450}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full object-cover"
+                />
+                <div className="mt-3 flex items-center justify-between gap-2 px-1">
+                  <p className="font-display text-sm font-bold text-[#1b1314]">
+                    {t(featuredPhotos[1].caption)}
+                  </p>
+                  <span className="font-mono-editorial shrink-0 text-[11px] text-[#7a1f22]">
+                    {t(featuredPhotos[1].date)}
+                  </span>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Foundation Anchor Card: Filosofi Rumah Bolon Spanning Cleanly Beneath the Triptych */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-60px' }}
+            transition={{ duration: 0.6, delay: 0.08 }}
+            className="relative z-10 mx-auto mt-10 max-w-4xl"
+          >
+            <div className="relative overflow-hidden rounded-3xl border border-[#9e2a2b]/30 bg-[#fffaf2]/92 p-7 shadow-xl backdrop-blur-[2px] sm:px-10 sm:py-8">
+              <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-[#9e2a2b] to-transparent opacity-75" />
+              <div className="flex flex-col items-center text-center sm:flex-row sm:items-start sm:gap-6 sm:text-left">
+                <div className="mb-3 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-[#d4a359]/45 bg-[#231013] text-[#f0c775] shadow-md sm:mb-0">
+                  <RumahBolonEmblem className="h-8 w-10 text-[#f0c775]" />
+                </div>
+                <div>
+                  <h3 className="font-display text-2xl font-bold text-[#1b1314]">
+                    {t(UI_LABELS.home.rumahBolonTitle)}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#352527] sm:text-base">
+                    {t(UI_LABELS.home.rumahBolonBody)}
+                  </p>
+                </div>
               </div>
             </div>
           </motion.div>
@@ -242,7 +354,7 @@ export const HomePage: React.FC = () => {
 
       <UlosDivider variant="double" />
 
-      {/* Section 4: Warm Sandstone Goals / Our Hope + Real Photo & CTAs */}
+      {/* Section 5: Warm Sandstone Goals / Our Hope + Real Photo & CTAs */}
       <section className="relative overflow-hidden bg-[#ede2d1] py-20 text-[#1b1314] sm:py-28">
         <img
           src="/media/Gorga/processed/gorga-05-simetris-crimson.svg"
@@ -252,7 +364,7 @@ export const HomePage: React.FC = () => {
           loading="lazy"
           decoding="async"
           aria-hidden="true"
-          className="pointer-events-none absolute -left-24 top-1/2 h-[560px] w-auto -translate-y-1/2 opacity-[0.07]"
+          className="pointer-events-none absolute -left-24 top-1/2 h-[560px] w-auto -translate-y-1/2 opacity-[0.16]"
         />
 
         <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12">

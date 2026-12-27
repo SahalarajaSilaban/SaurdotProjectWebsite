@@ -12,6 +12,8 @@
     --color-ink: #1b1314;
 
     --font-display: 'Fraunces', Georgia, serif;
+    --font-slogan: 'Cormorant Garamond', 'Fraunces', Georgia, serif;
+    --font-handwriting: 'Kalam', cursive, Georgia, serif;
     --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     --font-mono: 'Courier Prime', ui-monospace, SFMono-Regular, monospace;
   }
@@ -26,6 +28,82 @@
 
 .font-display {
   font-family: var(--font-display);
+}
+
+.font-slogan {
+  font-family: var(--font-slogan);
+  font-feature-settings: "liga" 1, "dlig" 1, "swsh" 1;
+}
+
+.font-handwriting {
+  font-family: var(--font-handwriting);
+}
+
+.font-elegant-bold {
+  font-family: var(--font-slogan);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.005em;
+}
+
+@keyframes cursorHintMove {
+  0%, 10% { transform: translateY(0) scale(1); }
+  40% { transform: translateY(-14px) scale(1); }
+  50% { transform: translateY(-14px) scale(0.82); }
+  60% { transform: translateY(-14px) scale(1); }
+  90%, 100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes cursorHintRipple {
+  0%, 48% { opacity: 0; transform: scale(0.3); }
+  52% { opacity: 0.95; transform: scale(0.5); }
+  72% { opacity: 0; transform: scale(1.7); }
+  100% { opacity: 0; transform: scale(1.7); }
+}
+
+.cursor-hint-loop {
+  animation: cursorHintMove 2.6s ease-in-out infinite;
+}
+
+.cursor-hint-ripple {
+  animation: cursorHintRipple 2.6s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-hint-loop,
+  .cursor-hint-ripple {
+    animation: none;
+  }
+}
+
+@keyframes sloganLuster {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.slogan-display-hook {
+  font-family: var(--font-slogan);
+  font-feature-settings: "liga" 1, "dlig" 1, "swsh" 1;
+  background-image: linear-gradient(
+    110deg,
+    #4e0f12 0%,
+    #9e2023 26%,
+    #c5832b 50%,
+    #8f1c1f 74%,
+    #4e0f12 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: sloganLuster 8s ease-in-out infinite;
+  filter:
+    drop-shadow(0 2px 0 rgba(212, 163, 89, 0.38))
+    drop-shadow(0 12px 26px rgba(142, 32, 34, 0.22));
 }
 
 .font-mono-editorial {

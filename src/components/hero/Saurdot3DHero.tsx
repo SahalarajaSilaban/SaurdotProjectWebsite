@@ -196,7 +196,7 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
           fetchPriority="high"
           decoding="sync"
           aria-hidden="true"
-          className="absolute left-1/2 top-1/2 h-[88vh] w-auto -translate-x-1/2 -translate-y-1/2 object-contain opacity-[0.18]"
+          className="absolute left-1/2 top-1/2 h-[88vh] w-auto -translate-x-1/2 -translate-y-1/2 object-contain opacity-[0.24]"
         />
         <img
           src="/media/Gorga/processed/gorga-01-lineart-gold.svg"
@@ -205,7 +205,7 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
           height={1042}
           decoding="async"
           aria-hidden="true"
-          className="absolute -left-16 top-1/2 hidden h-[85vh] w-auto -translate-y-1/2 object-contain opacity-[0.26] md:block"
+          className="absolute -left-16 top-1/2 hidden h-[85vh] w-auto -translate-y-1/2 object-contain opacity-[0.34] md:block"
         />
         <img
           src="/media/Gorga/processed/gorga-01-lineart-gold.svg"
@@ -214,7 +214,7 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
           height={1042}
           decoding="async"
           aria-hidden="true"
-          className="absolute -right-16 top-1/2 hidden h-[85vh] w-auto -translate-y-1/2 -scale-x-100 object-contain opacity-[0.26] md:block"
+          className="absolute -right-16 top-1/2 hidden h-[85vh] w-auto -translate-y-1/2 -scale-x-100 object-contain opacity-[0.34] md:block"
         />
       </div>
 

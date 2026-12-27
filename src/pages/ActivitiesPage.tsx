@@ -118,7 +118,10 @@ export const ActivitiesPage: React.FC = () => {
                 {/* Multi-photo strip preview */}
                 {activity.photos.length > 1 && (
                   <div className="grid grid-cols-4 gap-1 bg-[#1b0e10] p-1.5">
-                    {activity.photos.slice(1, 5).map((photo, idx) => (
+                    {activity.photos
+                      .filter((p) => p.src !== activity.coverImage)
+                      .slice(0, 4)
+                      .map((photo, idx) => (
                       <img
                         key={idx}
                         src={photo.thumbSrc}

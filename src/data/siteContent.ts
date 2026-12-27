@@ -4,6 +4,8 @@ export const HERO_LOGO_CONFIG = {
   svgSrc: '/media/logo/LogoFor3D-vector.svg',
   fallbackLogoSrc: '/media/logo/LogoFor3D-fallback.webp',
   navbarLogoSrc: '/media/logo/LogoKiriAtas-clean.webp',
+  houseGorgaDarkSrc: '/media/logo/LogoHouseGorga.svg',
+  houseGorgaLightSrc: '/media/logo/LogoHouseGorga-light.svg',
 };
 
 export const AKSARA_BATAK_SVGS = [
@@ -47,6 +49,56 @@ export const UI_LABELS = {
     },
   },
   home: {
+    sloganBadge: {
+      id: 'FALSAFAH LUHUR BATAK',
+      en: 'NOBLE BATAK PHILOSOPHY',
+    },
+    sloganTitle: {
+      id: 'Saurdot Satahi Saoloan',
+      en: 'Saurdot Satahi Saoloan',
+    },
+    sloganBody: {
+      id: 'Prinsip yang mengakar kuat dalam kehidupan masyarakat Batak. Saurdot bermakna satu irama atau selaras, Satahi mencerminkan kedekatan emosional untuk saling merasakan, dan Saoloan berarti satu keinginan yang menyatukan pilihan langkah. Secara utuh, falsafah ini berarti hidup bersama secara selaras, sehati dan sepakat melangkah di jalan yang sama demi mencapai tujuan bersama.',
+      en: 'A principle deeply rooted in Batak communal life. Saurdot signifies moving in one rhythm or harmony, Satahi reflects deep emotional closeness to feel with one another, and Saoloan embodies a shared will that unites our chosen path. As a whole, this philosophy means living together in harmony, of one heart and united in walking the same path toward a common purpose.',
+    },
+    sloganPillars: [
+      {
+        word: 'Saurdot',
+        meaning: { id: 'Satu Irama & Selaras', en: 'One Rhythm & Harmony' },
+      },
+      {
+        word: 'Satahi',
+        meaning: { id: 'Sehati & Saling Merasakan', en: 'Shared Heart & Empathy' },
+      },
+      {
+        word: 'Saoloan',
+        meaning: { id: 'Satu Keinginan & Langkah', en: 'United Will & Path' },
+      },
+    ],
+    sloganCta: {
+      id: 'Kenali Kami Lebih Dekat',
+      en: 'Get To Know More About Us',
+    },
+    logoBadge: {
+      id: 'FILOSOFI LAMBANG & ARSITEKTUR ADAT',
+      en: 'EMBLEM & HERITAGE ARCHITECTURE',
+    },
+    logoHeading: {
+      id: 'Filosofi Jabu Bolon',
+      en: 'Jabu Bolon Philosophy',
+    },
+    logoSymbolBody: {
+      id: 'Lambang Saurdot memadukan atap megah Rumah Bolon dengan ukiran Gorga Batak di jantungnya. Lengkungan atap yang menjulang melambangkan keteguhan hati dan cita-cita luhur generasi muda, sementara sulur Gorga yang saling bertaut merepresentasikan keharmonisan, kearifan budaya, serta ikatan persaudaraan yang tak terputus.',
+      en: 'The Saurdot emblem unites the soaring roofline of the traditional Rumah Bolon with intricate Batak Gorga carvings at its heart. Its curved gable symbolizes steadfast spirit and high aspirations among youth, while the interlocking Gorga scrolls represent harmony, cultural wisdom, and an unbroken bond of kinship.',
+    },
+    logoHoverHint: {
+      id: 'Arahkan kursor ke lambang',
+      en: 'Hover over the emblem',
+    },
+    logoCloudTitle: {
+      id: 'Makna Lambang Saurdot',
+      en: 'Meaning of the Saurdot Emblem',
+    },
     identityBadge: {
       id: 'Komunitas Sosial & Pendidikan • Est. 2025',
       en: 'Social & Educational Community • Est. 2025',

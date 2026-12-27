@@ -61,7 +61,7 @@ export const ContactPage: React.FC = () => {
             width={736}
             height={1042}
             decoding="async"
-            className="h-[360px] w-auto select-none object-contain opacity-[0.26]"
+            className="h-[360px] w-auto select-none object-contain opacity-[0.34]"
           />
           <img
             src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
@@ -70,7 +70,7 @@ export const ContactPage: React.FC = () => {
             height={1042}
             loading="lazy"
             decoding="async"
-            className="h-[360px] w-auto select-none object-contain opacity-[0.26]"
+            className="h-[360px] w-auto select-none object-contain opacity-[0.34]"
           />
         </div>
 
@@ -85,7 +85,7 @@ export const ContactPage: React.FC = () => {
             width={736}
             height={1042}
             decoding="async"
-            className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.26]"
+            className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.34]"
           />
           <img
             src="/media/Gorga/processed/gorga-01-lineart-crimson.svg"
@@ -94,7 +94,7 @@ export const ContactPage: React.FC = () => {
             height={1042}
             loading="lazy"
             decoding="async"
-            className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.26]"
+            className="h-[360px] w-auto -scale-x-100 select-none object-contain opacity-[0.34]"
           />
         </div>
 

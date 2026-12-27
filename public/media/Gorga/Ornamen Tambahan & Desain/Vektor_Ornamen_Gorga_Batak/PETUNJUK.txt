@@ -1,0 +1,8 @@
+VEKTOR ORNAMEN GORGA BATAK
+
+- Ornamen_Gorga_Batak.svg: SVG dengan latar putih, objek garis hitam dapat diedit.
+- Ornamen_Gorga_Batak_4x.png: PNG resolusi 4x dengan latar putih.
+- Ornamen_Gorga_Batak_Transparan.svg: SVG tanpa latar, hanya garis hitam.
+- Ornamen_Gorga_Batak_Transparan_4x.png: PNG resolusi 4x transparan.
+
+Garis ornamen merupakan path vektor dan warna isi path dapat diganti. Hasil tracing mengikuti detail pada gambar sumber 626 x 626 piksel; detail sangat halus mungkin sedikit disederhanakan.

@@ -96,11 +96,11 @@ export const MembersPage: React.FC = () => {
           height={640}
           decoding="async"
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 h-full w-full select-none object-cover object-center opacity-75 mix-blend-multiply contrast-[1.12]"
+          className="pointer-events-none absolute inset-0 h-full w-full select-none object-cover object-center opacity-90 mix-blend-multiply contrast-[1.15]"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#f6efe4]/68 via-[#f6efe4]/30 to-transparent"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#f6efe4]/58 via-[#f6efe4]/24 to-transparent"
         />
 
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
@@ -186,7 +186,7 @@ export const MembersPage: React.FC = () => {
             loading="lazy"
             decoding="async"
             aria-hidden="true"
-            className="pointer-events-none absolute -right-24 top-16 h-[560px] w-auto opacity-[0.07]"
+            className="pointer-events-none absolute -right-24 top-16 h-[560px] w-auto opacity-[0.16]"
           />
 
           <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
