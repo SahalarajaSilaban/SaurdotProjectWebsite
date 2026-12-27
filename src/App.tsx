@@ -1,10 +1,14 @@
-import React, { Suspense, lazy, useEffect } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { LanguageProvider } from './context/LanguageContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
-import { HomePage } from './pages/HomePage';
+import { ComingSoonPage } from './pages/ComingSoonPage';
+import { resolveShouldShowComingSoon } from './config/comingSoon';
 
+const HomePage = lazy(() =>
+  import('./pages/HomePage').then((m) => ({ default: m.HomePage }))
+);
 const ActivitiesPage = lazy(() =>
   import('./pages/ActivitiesPage').then((m) => ({ default: m.ActivitiesPage }))
 );
@@ -27,6 +31,12 @@ const ScrollToTop: React.FC = () => {
 };
 
 export function App() {
+  const [showComingSoon] = useState<boolean>(() => resolveShouldShowComingSoon());
+
+  if (showComingSoon) {
+    return <ComingSoonPage />;
+  }
+
   return (
     <LanguageProvider>
       <BrowserRouter>
