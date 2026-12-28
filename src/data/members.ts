@@ -95,6 +95,17 @@ export const MEMBERS_DATA: MemberItem[] = [
     ]),
   },
   {
+    id: 'gerald-sihotang',
+    name: 'Gerald D. F. Sihotang',
+    role: {
+      id: 'Anggota',
+      en: 'Member',
+    },
+    generation: '1.0',
+    cohortLabel: 'Saurdot 1.0 • Angkatan XII',
+    photos: buildGen1Paths('Gerald D. F. Sihotang', ['33.webp', '34.webp', '36.webp']),
+  },
+  {
     id: 'karen-panjaitan',
     name: 'Karen N. Panjaitan',
     role: {
