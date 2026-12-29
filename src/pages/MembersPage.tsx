@@ -164,7 +164,7 @@ export const MembersPage: React.FC = () => {
               </span>
             </div>
 
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
               {gen1Members.map((member, index) => (
                 <MemberCard key={member.id} member={member} index={index} />
               ))}

@@ -32,7 +32,7 @@ export const MEMBERS_DATA: MemberItem[] = [
     },
     generation: '1.0',
     cohortLabel: 'Saurdot 1.0 • Angkatan XII',
-    photos: buildGen1Paths('Gabriel D. S. Silaban', ['6.webp', '7.webp', '8.webp']),
+    photos: buildGen1Paths('Gabriel D. S. Silaban', ['7.webp', '6.webp', '8.webp']),
   },
   {
     id: 'mauritz-napitupulu',

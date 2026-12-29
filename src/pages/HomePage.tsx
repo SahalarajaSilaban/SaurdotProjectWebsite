@@ -144,7 +144,84 @@ export const HomePage: React.FC = () => {
 
       <UlosDivider variant="gorga" />
 
-      {/* Section 3 (OVERHAULED): Symmetrical Architectural Triptych Over Centered Vektor_Ornamen_Gorga_Batak */}
+      {/* Section 3 (SWAPPED): Vision & Mission (Dark Gorga Panel, NO White Box, Bright Subtle-Glow Crimson Visi) */}
+      <section className="relative overflow-hidden bg-[#1b0d10] py-20 text-[#f5efe6] sm:py-28">
+        <div
+          className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-[0.12]"
+          style={{
+            backgroundImage:
+              "url('/media/Gorga/Ornamen Tambahan & Desain/03_Gorga_Panel_Merah_Hitam.svg')",
+          }}
+        />
+        <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-15">
+          <GorgaBackdrop tone="cream" className="h-[92%] w-full max-w-5xl" />
+        </div>
+
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-80px' }}
+            className="mx-auto max-w-4xl space-y-14"
+          >
+            {/* Vision Block — no white box; refined brighter crimson with subtle tasteful glow */}
+            <div className="px-2 text-center">
+              <div className="mb-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.26em] text-[#d4a359]">
+                <Compass className="h-4 w-4" />
+                <span>{t(UI_LABELS.home.visionLabel)}</span>
+              </div>
+              <p
+                className="font-display mx-auto max-w-3xl text-2xl font-bold leading-relaxed sm:text-4xl"
+                style={{
+                  color: '#ff6464',
+                  textShadow:
+                    '0 0 18px rgba(255, 92, 92, 0.34), 0 2px 10px rgba(0, 0, 0, 0.45)',
+                }}
+              >
+                “{t(UI_LABELS.home.visionText)}”
+              </p>
+            </div>
+
+            {/* Mission Block */}
+            <div>
+              <div className="mb-6 text-center">
+                <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.26em] text-[#d4a359]">
+                  <Target className="h-4 w-4" />
+                  {t(UI_LABELS.home.missionLabel)}
+                </span>
+              </div>
+
+              <div className="grid gap-4 sm:grid-cols-2">
+                {UI_LABELS.home.missions.map((mission, idx) => (
+                  <motion.div
+                    key={idx}
+                    initial={{ opacity: 0, y: 16 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: idx * 0.06 }}
+                    className={`rounded-2xl border border-[#d4a359]/30 bg-[#261216]/85 p-5 backdrop-blur-sm ${
+                      idx === UI_LABELS.home.missions.length - 1 ? 'sm:col-span-2' : ''
+                    }`}
+                  >
+                    <div className="flex items-start gap-4">
+                      <span className="font-mono-editorial flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#b83a3a] text-sm font-bold text-[#f5efe6]">
+                        0{idx + 1}
+                      </span>
+                      <p className="text-sm leading-relaxed text-[#f5efe6]/90 sm:text-base">
+                        {t(mission)}
+                      </p>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      <UlosDivider variant="gorga" />
+
+      {/* Section 4 (SWAPPED): Symmetrical Architectural Triptych Over Centered Vektor_Ornamen_Gorga_Batak */}
       <section className="relative overflow-x-clip bg-[#efe5d5] py-16 text-[#1b1314] sm:py-24">
         <JabuBolonGorgaBackdrop />
 
@@ -269,83 +346,6 @@ export const HomePage: React.FC = () => {
                     {t(UI_LABELS.home.rumahBolonBody)}
                   </p>
                 </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      <UlosDivider variant="gorga" />
-
-      {/* Section 3: Vision & Mission (Dark Gorga Panel, NO White Box, Bright Subtle-Glow Crimson Visi) */}
-      <section className="relative overflow-hidden bg-[#1b0d10] py-20 text-[#f5efe6] sm:py-28">
-        <div
-          className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-[0.12]"
-          style={{
-            backgroundImage:
-              "url('/media/Gorga/Ornamen Tambahan & Desain/03_Gorga_Panel_Merah_Hitam.svg')",
-          }}
-        />
-        <div className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-15">
-          <GorgaBackdrop tone="cream" className="h-[92%] w-full max-w-5xl" />
-        </div>
-
-        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-80px' }}
-            className="mx-auto max-w-4xl space-y-14"
-          >
-            {/* Vision Block — no white box; refined brighter crimson with subtle tasteful glow */}
-            <div className="px-2 text-center">
-              <div className="mb-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.26em] text-[#d4a359]">
-                <Compass className="h-4 w-4" />
-                <span>{t(UI_LABELS.home.visionLabel)}</span>
-              </div>
-              <p
-                className="font-display mx-auto max-w-3xl text-2xl font-bold leading-relaxed sm:text-4xl"
-                style={{
-                  color: '#ff6464',
-                  textShadow:
-                    '0 0 18px rgba(255, 92, 92, 0.34), 0 2px 10px rgba(0, 0, 0, 0.45)',
-                }}
-              >
-                “{t(UI_LABELS.home.visionText)}”
-              </p>
-            </div>
-
-            {/* Mission Block */}
-            <div>
-              <div className="mb-6 text-center">
-                <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.26em] text-[#d4a359]">
-                  <Target className="h-4 w-4" />
-                  {t(UI_LABELS.home.missionLabel)}
-                </span>
-              </div>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                {UI_LABELS.home.missions.map((mission, idx) => (
-                  <motion.div
-                    key={idx}
-                    initial={{ opacity: 0, y: 16 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: idx * 0.06 }}
-                    className={`rounded-2xl border border-[#d4a359]/30 bg-[#261216]/85 p-5 backdrop-blur-sm ${
-                      idx === UI_LABELS.home.missions.length - 1 ? 'sm:col-span-2' : ''
-                    }`}
-                  >
-                    <div className="flex items-start gap-4">
-                      <span className="font-mono-editorial flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#b83a3a] text-sm font-bold text-[#f5efe6]">
-                        0{idx + 1}
-                      </span>
-                      <p className="text-sm leading-relaxed text-[#f5efe6]/90 sm:text-base">
-                        {t(mission)}
-                      </p>
-                    </div>
-                  </motion.div>
-                ))}
               </div>
             </div>
           </motion.div>

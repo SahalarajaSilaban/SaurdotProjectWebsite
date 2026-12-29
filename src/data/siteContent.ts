@@ -113,16 +113,16 @@ export const UI_LABELS = {
     },
     rumahBolonTitle: {
       id: 'Filosofi Rumah Bolon',
-      en: 'Rumah Bolon Philosophy',
+      en: 'House Bolon Philosophy',
     },
     rumahBolonBody: {
-      id: 'Terinspirasi dari kepala Rumah Bolon yang mengangkat makna kekuatan, perlindungan, dan kebersamaan. Dalam budaya Batak, bagian kepala rumah adat dipercaya sebagai penjaga dan simbol kebanggaan keluarga. Semangat itulah yang kami bawa dalam diri kami: menjadi tempat untuk saling menguatkan, berbagi, sekaligus wadah untuk tumbuh bersama—seperti Rumah Bolon yang menaungi seluruh keluarga.',
-      en: 'Inspired by the crown of the traditional Batak Rumah Bolon, symbolizing strength, shelter, and togetherness. In Batak heritage, the upper structure stands as a guardian and emblem of family pride. We carry that same spirit—becoming a space to uplift one another, share kindness, and grow together under one protective roof.',
+      id: 'Terinspirasi dari kepala Rumah Bolon yang mengangkat makna kekuatan, perlindungan, dan kebersamaan. Dalam budaya Batak, bagian kepala rumah adat dipercaya sebagai penjaga dan simbol kebanggaan keluarga. Semangat itulah yang kami bawa dalam diri kami menjadi tempat untuk saling menguatkan, berbagi, sekaligus wadah untuk tumbuh bersama seperti Rumah Bolon yang menaungi seluruh keluarga.',
+      en: 'Inspired by the crown of the traditional Batak House Bolon, symbolizing strength, shelter, and togetherness. In Batak heritage, the upper structure stands as a guardian and emblem of family pride. We carry that same spirit—becoming a space to uplift one another, share kindness, and grow together under one protective roof.',
     },
     visionLabel: { id: 'VISI', en: 'VISION' },
     visionText: {
-      id: 'Terwujudnya lingkungan yang beriman, berkarakter, peduli, dan berdaya guna melalui semangat “Saurdot Satahi Saoloan” dalam berbagai kegiatan yang bermanfaat.',
-      en: 'Realizing a faithful, character-driven, caring, and empowered community through the spirit of “Saurdot Satahi Saoloan” in impactful activities.',
+      id: "Terwujudnya lingkungan yang beriman, berkarakter, peduli, dan berdaya guna melalui semangat 'Saurdot Satahi Saoloan' dalam berbagai kegiatan yang bermanfaat.",
+      en: "Realizing a faithful, character-driven, caring, and empowered community through the spirit of 'Saurdot Satahi Saoloan' in impactful activities.",
     },
     missionLabel: { id: 'MISI', en: 'MISSION' },
     missions: [
@@ -213,12 +213,12 @@ export const UI_LABELS = {
       en: 'Roots Growing in Batak Heritage',
     },
     originBody: {
-      id: 'Berawal dari semangat pelajar SMAN 2 Lintongnihuta pada tahun 2025, Saurdot dibentuk sebagai wadah aksi sosial dan edukasi. Kata “Saurdot, Satahi, Saoloan” kami pilih sebagai kompas nilai—mengajak setiap anggota berjalan seiring, bersepakat dalam niat baik, dan saling menguatkan dalam tindakan nyata.',
+      id: 'Berawal dari semangat pelajar SMAN 2 Lintongnihuta pada tahun 2025, Saurdot dibentuk sebagai wadah aksi sosial dan edukasi. Kata “Saurdot, Satahi, Saoloan” kami pilih sebagai kompas nilai, mengajak setiap anggota berjalan seiring, bersepakat dalam niat baik, dan saling menguatkan dalam tindakan nyata.',
       en: 'Starting from students at SMAN 2 Lintongnihuta in 2025, Saurdot was formed as a youth-led social and educational project. “Saurdot, Satahi, Saoloan” serves as our moral compass—inviting every member to walk in harmony, share noble intent, and uplift one another in real action.',
     },
     pillarsTitle: {
-      id: 'Tiga Pilar Pergerakan Saurdot',
-      en: 'Three Pillars of Saurdot',
+      id: 'Tiga Pilar Penggerak Saurdot',
+      en: 'Three Driving Pillars of Saurdot',
     },
     pillars: [
       {
@@ -229,10 +229,10 @@ export const UI_LABELS = {
         },
       },
       {
-        title: { id: 'Edukasi yang Menyenangkan', en: 'Joyful Education' },
+        title: { id: 'Kepedulian & Keterlibatan', en: 'Care & Engagement' },
         desc: {
-          id: 'Menghadirkan pembelajaran interaktif, permainan edukatif, dan ruang rasa ingin tahu bagi adik-adik sekolah dasar dan masyarakat.',
-          en: 'Bringing interactive teaching, educational games, and joyful curiosity to elementary students and local learners.',
+          id: 'Membuka ruang bagi para siswa untuk hadir di tengah masyarakat, menumbuhkan empati, serta saling belajar melalui interaksi yang tulus dan berdampak.',
+          en: 'Opening space for students to be present in the community, nurturing empathy, and learning together through sincere and impactful interaction.',
         },
       },
       {
