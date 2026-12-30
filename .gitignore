@@ -35,3 +35,6 @@ pnpm-debug.log*
 Thumbs.db
 *.suo
 *.sw?
+
+# Launch video / Hyperframes output
+brag-output/
