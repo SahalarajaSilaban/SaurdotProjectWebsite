@@ -5,7 +5,7 @@
  * - Team members can preview the full website anytime via: `/?preview=saurdot`
  *   (and lock back to Coming Soon via: `/?preview=off`).
  */
-export const COMING_SOON_DEFAULT = true;
+export const COMING_SOON_DEFAULT = false;
 export const PREVIEW_QUERY_KEY = 'preview';
 export const PREVIEW_SECRET_VALUE = 'saurdot';
 const PREVIEW_STORAGE_KEY = 'saurdot_preview_unlocked';
