@@ -83,6 +83,7 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
   const [inView, setInView] = useState(true);
   const [pageVisible, setPageVisible] = useState(true);
   const [maxDpr, setMaxDpr] = useState(1.5);
+  const [isTouchDevice, setIsTouchDevice] = useState(false);
 
   const handleSceneReady = useCallback(() => setSceneReady(true), []);
   const handleSceneFallback = useCallback(() => {
@@ -98,12 +99,16 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
       return;
     }
 
-    const updateDpr = () => {
+    const updateViewportFlags = () => {
       const isNarrowMobile = window.innerWidth < 768;
+      const isCoarsePointer = window.matchMedia('(pointer: coarse)').matches;
+      const isPortraitTouch = navigator.maxTouchPoints > 0 && window.innerHeight > window.innerWidth;
       setMaxDpr(isNarrowMobile ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
+      // Detects mobile phones even when "Desktop site" mode fakes a wide viewport, without affecting PC
+      setIsTouchDevice(isCoarsePointer || isPortraitTouch || isNarrowMobile);
     };
-    updateDpr();
-    window.addEventListener('resize', updateDpr, { passive: true });
+    updateViewportFlags();
+    window.addEventListener('resize', updateViewportFlags, { passive: true });
 
     let cancelled = false;
     let idleId: number | undefined;
@@ -141,7 +146,7 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
         window.cancelIdleCallback(idleId);
       }
       if (timerId !== undefined) clearTimeout(timerId);
-      window.removeEventListener('resize', updateDpr);
+      window.removeEventListener('resize', updateViewportFlags);
       motionQuery.removeEventListener('change', onMotionChange);
     };
   }, []);
@@ -174,7 +179,7 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
   return (
     <section
       ref={sectionRef}
-      className="relative flex h-[100svh] min-h-[540px] w-full items-center justify-center overflow-hidden md:h-screen"
+      className="relative flex h-[100svh] min-h-[540px] w-full items-center justify-center overflow-hidden"
       style={{
         background:
           'radial-gradient(circle at 50% 48%, #f2e4d3 0%, #dfb89b 28%, #b34946 66%, #7d2224 100%)',
@@ -237,11 +242,13 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
         </div>
       )}
 
-      {/* Subtle scroll cue — raised on mobile so it stays clearly visible above browser controls */}
+      {/* Subtle scroll cue — raised on touch/mobile (including Desktop Site mode on phones) without affecting PC */}
       <button
         type="button"
         onClick={onScrollDown}
-        className="group absolute bottom-16 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-1 whitespace-nowrap rounded-full bg-[#1a0c0e]/55 px-4 py-1.5 text-[#f5efe6] shadow-lg backdrop-blur-sm transition hover:bg-[#1a0c0e]/75 sm:bottom-10 md:bottom-7"
+        className={`group absolute left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-1 whitespace-nowrap rounded-full bg-[#1a0c0e]/55 px-4 py-1.5 text-[#f5efe6] shadow-lg backdrop-blur-sm transition hover:bg-[#1a0c0e]/75 ${
+          isTouchDevice ? 'bottom-24' : 'bottom-7'
+        }`}
         aria-label={t(UI_LABELS.hero.scrollHint)}
       >
         <span className="font-mono-editorial text-[11px] uppercase tracking-[0.2em] sm:tracking-[0.22em]">
