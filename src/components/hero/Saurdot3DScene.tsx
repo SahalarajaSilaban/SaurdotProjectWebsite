@@ -277,6 +277,7 @@ const AksaraGlyphMesh: React.FC<{
 export interface Saurdot3DSceneProps {
   isActive: boolean;
   maxDpr: number;
+  enableOrbit?: boolean;
   onReady: () => void;
   onFallback: () => void;
 }
@@ -284,6 +285,7 @@ export interface Saurdot3DSceneProps {
 const Saurdot3DScene: React.FC<Saurdot3DSceneProps> = ({
   isActive,
   maxDpr,
+  enableOrbit = true,
   onReady,
   onFallback,
 }) => {
@@ -293,8 +295,12 @@ const Saurdot3DScene: React.FC<Saurdot3DSceneProps> = ({
       frameloop={isActive ? 'always' : 'never'}
       camera={{ position: [0, 0, 7.2], fov: 42 }}
       gl={{ antialias: maxDpr > 1, alpha: true, powerPreference: 'high-performance' }}
+      style={{ touchAction: enableOrbit ? 'none' : 'pan-y' }}
       onCreated={({ gl }) => {
         gl.setPixelRatio(Math.min(window.devicePixelRatio || 1, maxDpr));
+        if (!enableOrbit) {
+          gl.domElement.style.touchAction = 'pan-y';
+        }
         const ctx = gl.getContext();
         const dbg = ctx.getExtension('WEBGL_debug_renderer_info');
         const rendererName = dbg
@@ -316,15 +322,17 @@ const Saurdot3DScene: React.FC<Saurdot3DSceneProps> = ({
         <FlyingAksaraBatak />
       </Suspense>
 
-      <OrbitControls
-        enableZoom={false}
-        enablePan={false}
-        rotateSpeed={0.65}
-        minPolarAngle={Math.PI / 2.4}
-        maxPolarAngle={Math.PI / 1.7}
-        minAzimuthAngle={-Math.PI / 3.5}
-        maxAzimuthAngle={Math.PI / 3.5}
-      />
+      {enableOrbit && (
+        <OrbitControls
+          enableZoom={false}
+          enablePan={false}
+          rotateSpeed={0.65}
+          minPolarAngle={Math.PI / 2.4}
+          maxPolarAngle={Math.PI / 1.7}
+          minAzimuthAngle={-Math.PI / 3.5}
+          maxAzimuthAngle={Math.PI / 3.5}
+        />
+      )}
     </Canvas>
   );
 };
