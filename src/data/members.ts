@@ -132,10 +132,7 @@ export const MEMBERS_DATA: MemberItem[] = [
   {
     id: 'gen2-rafael',
     name: 'Rafael Y. Panjaitan',
-    role: {
-      id: 'Ketua',
-      en: 'Chairman',
-    },
+    role: { id: 'Anggota', en: 'Member' },
     generation: '2.0',
     cohortLabel: 'Saurdot 2.0',
     photos: resolveGen2Photos('Rafael Y. Panjaitan'),
@@ -151,7 +148,7 @@ export const MEMBERS_DATA: MemberItem[] = [
   {
     id: 'gen2-aurel',
     name: 'Aurel I. Manik',
-    role: { id: 'Anggota', en: 'Member' },
+    role: { id: 'Bendahara', en: 'Treasurer' },
     generation: '2.0',
     cohortLabel: 'Saurdot 2.0',
     photos: resolveGen2Photos('Aurel I. Manik'),
@@ -167,7 +164,7 @@ export const MEMBERS_DATA: MemberItem[] = [
   {
     id: 'gen2-johan',
     name: 'Johan R. Silalahi',
-    role: { id: 'Anggota', en: 'Member' },
+    role: { id: 'Ketua', en: 'Chairman' },
     generation: '2.0',
     cohortLabel: 'Saurdot 2.0',
     photos: resolveGen2Photos('Johan R. Silalahi'),
@@ -175,7 +172,7 @@ export const MEMBERS_DATA: MemberItem[] = [
   {
     id: 'gen2-krisjhon',
     name: 'Krisjhon M. Purba',
-    role: { id: 'Anggota', en: 'Member' },
+    role: { id: 'Wakil Ketua', en: 'Vice Chairman' },
     generation: '2.0',
     cohortLabel: 'Saurdot 2.0',
     photos: resolveGen2Photos('Krisjhon M. Purba'),
@@ -191,7 +188,7 @@ export const MEMBERS_DATA: MemberItem[] = [
   {
     id: 'gen2-naomi',
     name: 'Naomi A. Sihombing',
-    role: { id: 'Anggota', en: 'Member' },
+    role: { id: 'Sekretaris', en: 'Secretary' },
     generation: '2.0',
     cohortLabel: 'Saurdot 2.0',
     photos: resolveGen2Photos('Naomi A. Sihombing'),
