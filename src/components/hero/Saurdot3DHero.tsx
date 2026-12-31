@@ -83,7 +83,6 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
   const [inView, setInView] = useState(true);
   const [pageVisible, setPageVisible] = useState(true);
   const [maxDpr, setMaxDpr] = useState(1.5);
-  const [isTouchViewport, setIsTouchViewport] = useState(false);
 
   const handleSceneReady = useCallback(() => setSceneReady(true), []);
   const handleSceneFallback = useCallback(() => {
@@ -99,14 +98,12 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
       return;
     }
 
-    const updateViewportFlags = () => {
+    const updateDpr = () => {
       const isNarrowMobile = window.innerWidth < 768;
-      const isCoarsePointer = window.matchMedia('(pointer: coarse)').matches;
       setMaxDpr(isNarrowMobile ? 1 : Math.min(window.devicePixelRatio || 1, 1.5));
-      setIsTouchViewport(isCoarsePointer || isNarrowMobile);
     };
-    updateViewportFlags();
-    window.addEventListener('resize', updateViewportFlags, { passive: true });
+    updateDpr();
+    window.addEventListener('resize', updateDpr, { passive: true });
 
     let cancelled = false;
     let idleId: number | undefined;
@@ -144,7 +141,7 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
         window.cancelIdleCallback(idleId);
       }
       if (timerId !== undefined) clearTimeout(timerId);
-      window.removeEventListener('resize', updateViewportFlags);
+      window.removeEventListener('resize', updateDpr);
       motionQuery.removeEventListener('change', onMotionChange);
     };
   }, []);
@@ -224,19 +221,14 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
       {/* Instant Static Logo Fallback (fades out seamlessly once 3D mesh finishes extruding) */}
       <HeroStaticFallback hidden={show3D && sceneReady} />
 
-      {/* Deferred Interactive 3D Canvas (pointer-events disabled on touch/mobile so vertical scroll never gets blocked) */}
+      {/* Deferred Interactive 3D Canvas */}
       {show3D && (
-        <div
-          className={`relative z-10 h-full w-full ${
-            isTouchViewport ? 'pointer-events-none touch-pan-y' : 'cursor-grab active:cursor-grabbing'
-          }`}
-        >
+        <div className="relative z-10 h-full w-full cursor-grab active:cursor-grabbing">
           <CanvasErrorBoundary fallback={<HeroStaticFallback />}>
             <Suspense fallback={null}>
               <LazySaurdot3DScene
                 isActive={isLoopActive}
                 maxDpr={maxDpr}
-                enableOrbit={!isTouchViewport}
                 onReady={handleSceneReady}
                 onFallback={handleSceneFallback}
               />
@@ -245,17 +237,15 @@ export const Saurdot3DHero: React.FC<{ onScrollDown?: () => void }> = ({ onScrol
         </div>
       )}
 
-      {/* Subtle scroll cue — always anchored safely inside 100svh mobile viewport */}
+      {/* Subtle scroll cue — raised on mobile so it stays clearly visible above browser controls */}
       <button
         type="button"
         onClick={onScrollDown}
-        className="group absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-1 whitespace-nowrap rounded-full bg-[#1a0c0e]/55 px-4 py-1.5 text-[#f5efe6] shadow-lg backdrop-blur-sm transition hover:bg-[#1a0c0e]/75 sm:bottom-8"
+        className="group absolute bottom-16 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-1 whitespace-nowrap rounded-full bg-[#1a0c0e]/55 px-4 py-1.5 text-[#f5efe6] shadow-lg backdrop-blur-sm transition hover:bg-[#1a0c0e]/75 sm:bottom-10 md:bottom-7"
         aria-label={t(UI_LABELS.hero.scrollHint)}
       >
         <span className="font-mono-editorial text-[11px] uppercase tracking-[0.2em] sm:tracking-[0.22em]">
-          {show3D && sceneReady && !isTouchViewport
-            ? t(UI_LABELS.hero.dragHint)
-            : t(UI_LABELS.hero.scrollHint)}
+          {show3D && sceneReady ? t(UI_LABELS.hero.dragHint) : t(UI_LABELS.hero.scrollHint)}
         </span>
         <ChevronDown className="h-4 w-4 animate-bounce text-[#f5efe6]" />
       </button>
